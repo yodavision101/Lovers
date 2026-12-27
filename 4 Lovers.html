@@ -1,0 +1,2946 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4 Lovers</title>
+<meta name="claude:search" content="A private app of bold intimacy guides for married adults: tap-through tip decks with read aloud, quick reminders, search, and choose-what-happens-next scenarios to play as a couple. Each spouse keeps a flippable playing-card cheat sheet and swaps it with password-locked codes. Includes an idea picker for tonight, a private yes or maybe match and a locked backup. Opens on a neon sign over a hand of four cards. Near-black, crimson and gold look, like a couples card deck.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#150708;--deep:#0d0405;--rose:#5c111c;--glass:#ffffff12;--ink:#fbeee4;--soft:#dcbfb8;--gold:#efc078;--line:#efc07840}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,9vw,52px)}h2{font-size:27px}h3{font-size:21px}
+p{margin:0}.soft{color:var(--soft)}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;min-height:46px;border:1px solid var(--line);border-radius:14px;background:var(--glass);padding:10px 16px}
+button.go{background:var(--gold);color:#2a0d12;font-weight:600;border-color:var(--gold)}
+button:disabled{opacity:.4}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+main{max-width:760px;margin:auto;padding:0 18px 120px;display:grid;gap:30px}
+section{display:grid;gap:14px}.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1 1 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#hero{position:relative;overflow:hidden;text-align:center;padding:14px 0 26px;background:linear-gradient(#12081c,#220a18 45%,var(--bg))}
+.glow{position:absolute;left:50%;bottom:-10px;width:640px;height:400px;margin-left:-320px;background:radial-gradient(closest-side,#d4553b99,#8a1a3a66 45%,#0000);animation:gl 4.5s ease-in-out infinite alternate}
+@keyframes gl{0%{opacity:.7}30%{opacity:.95}45%{opacity:.78}70%{opacity:1}100%{opacity:.82}}
+.htop{position:relative;display:flex;justify-content:space-between;max-width:760px;margin:auto;padding:0 14px}
+.htop button{width:48px;padding:0;border-radius:50%;display:grid;place-items:center}.htop svg{width:23px;fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sign{position:relative;display:inline-block;margin:2px 0 0;padding:18px 30px 15px;border:3px solid #ffa3bd;border-radius:26px;box-shadow:0 0 16px #ff3d78,inset 0 0 16px #ff3d7888;animation:on 1.1s steps(1) 1}
+@keyframes on{0%{opacity:.25}12%{opacity:1}20%{opacity:.35}34%{opacity:1}42%{opacity:.5}50%{opacity:1}}
+.sign h1{font:italic 500 clamp(46px,14vw,60px)/1 "Playfair Display",Georgia,serif;color:#ffe9ef;text-shadow:0 0 9px #ff4d86,0 0 30px #ff1f66}
+.sign em{font-size:1.4em;line-height:.8;margin-right:.12em;color:#fff1d6;text-shadow:0 0 10px #ffb347,0 0 32px #ff8a1f}
+.sign small{display:block;margin-top:9px;font-size:16px;color:#ffd9a0;text-shadow:0 0 10px #ff9a2e}
+#hero>p{position:relative;margin:20px 0 0;font-size:18px;color:#f6d9cd}
+.hand{--w:min(22.5vw,112px);position:relative;display:flex;justify-content:center;margin-top:24px;height:calc(var(--w)*1.5 + 24px)}
+.hand button{position:relative;flex:none;width:var(--w);height:calc(var(--w)*1.5);margin:0 calc(var(--w)*-.065);padding:0 6px;border:1.5px solid #efc078;border-radius:13px;display:grid;align-content:center;justify-items:center;gap:8px;background:linear-gradient(160deg,hsl(var(--h) 70% 36%),hsl(var(--h) 65% 14%));box-shadow:0 12px 24px #000a;transform-origin:50% 130%;transform:translateY(var(--y)) rotate(var(--r));animation:deal .6s cubic-bezier(.2,.8,.3,1.1) backwards;transition:transform .2s}
+.hand button::after{content:"";position:absolute;inset:5px;border:1px solid #efc07855;border-radius:8px}
+.hand button:nth-child(1){--r:-8deg;--y:11px}.hand button:nth-child(2){--r:-3deg;--y:0px;animation-delay:.08s}.hand button:nth-child(3){--r:3deg;--y:0px;animation-delay:.16s}.hand button:nth-child(4){--r:8deg;--y:11px;animation-delay:.24s}
+.hand button:active{transform:translateY(-14px) rotate(0)}
+@keyframes deal{from{transform:translateY(130px) rotate(0);opacity:0}}
+.hand .ico{position:static;width:50%;opacity:1;stroke-width:1.8}.hand b{font:600 clamp(15px,4.2vw,19px)/1.08 "Playfair Display",Georgia,serif;min-height:2.16em;display:grid;place-items:center}
+.hand i{position:absolute;left:11px;top:7px;font:600 18px "Playfair Display",Georgia,serif;font-variant-numeric:lining-nums;color:#efc078}
+</style>
+<header id="hero"><div class="glow" aria-hidden="true"></div>
+<div class="htop"><button data-a="go" data-v="search" aria-label="Search every tip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button><button data-a="go" data-v="settings" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.8"/><circle cx="8" cy="17" r="2.8"/></svg></button></div>
+<div class="sign"><h1 aria-label="4 Lovers"><em>4</em>Lovers</h1><small>Open all night</small></div>
+<p>Your room is ready. Pick a card.</p><div class="hand" id="hand"></div></header>
+<style>
+#app{padding-top:26px}
+.list{display:grid;gap:10px}
+.sec{display:grid;text-align:left;gap:3px;padding:18px;border-radius:18px;background:linear-gradient(110deg,#8a1a2a,#2e0b10)}
+.sec span{color:var(--soft)}
+.tip{border:1px solid var(--line);border-radius:18px;background:var(--glass);display:grid}.tip.on{background:linear-gradient(155deg,#8a1a2a,#2e0b10)}
+.ttl{border:0;background:none;text-align:left;display:flex;justify-content:space-between;gap:10px;padding:14px 18px;width:100%}.ttl b{font:600 19px/1.25 "Playfair Display",Georgia,serif}.ttl span{color:var(--gold)}
+.tip p{padding:0 18px 16px}.tip .row{padding:0 14px 14px}.tip .row button{font-size:15px;padding:8px 12px}
+.tip [aria-pressed=true]{color:var(--gold);font-weight:600}
+.cat{padding:4px 18px}.cat .ttl{padding:12px 0}.cat:has([aria-expanded=true]){padding-bottom:18px}
+.star svg{display:block;fill:none;stroke:var(--gold);stroke-width:1.8}.star[aria-pressed=true] svg{fill:var(--gold)}
+.tiles{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.tiles .sec{min-height:92px;align-content:end;padding:16px}
+.sec,.tip.on{background:linear-gradient(135deg,hsl(var(--h,350) 66% 32%),hsl(var(--h,350) 60% 11%))}.sec{position:relative;overflow:hidden}
+.guide{display:grid;gap:34px}
+.top{position:relative;overflow:hidden;margin:-26px -18px 0;padding:22px 18px 40px;min-height:380px;display:grid;align-content:space-between;justify-items:start;gap:14px;border-radius:0 0 34px 34px;background:radial-gradient(circle at 78% 24%,hsl(var(--h) 72% 46%),hsl(var(--h) 66% 25%) 46%,hsl(var(--h) 60% 9%))}
+.top>*{position:relative}.top button{border-radius:99px;background:#0004}.top .ico{position:absolute;width:230px;right:-14px;top:14px;opacity:.9;stroke-width:.8}
+.top h1{font-size:clamp(42px,12vw,64px);margin-top:128px;text-shadow:0 2px 20px #0008}.top p{font-size:18px;max-width:34em}
+.menu{background:linear-gradient(160deg,hsl(var(--h) 62% 27%),hsl(var(--h) 60% 13%));color:#fff0e2;border-radius:24px;padding:32px 26px 26px;text-align:center;justify-items:center;position:relative;box-shadow:0 18px 40px #000a}.menu::before{content:"";position:absolute;inset:8px;border:1px solid var(--gold);border-radius:17px;opacity:.7;pointer-events:none}
+.menu .ico{position:static;width:54px;opacity:1;stroke-width:1.6}.menu h2{color:var(--gold)}
+.menu ul{list-style:none;margin:0;padding:0;width:100%}.menu li{padding:13px 4px;border-top:1px solid var(--line);font:600 19px/1.4 Figtree,system-ui,sans-serif;text-wrap:balance}
+.tips{border-bottom:1px solid var(--line)}.tips .tip{border-width:1px 0 0;border-radius:0;background:none}.tips .ttl{padding:16px 4px;align-items:center}.tips .ttl::after{content:"+";font:400 26px/1 Figtree,sans-serif;color:var(--gold)}
+.tips .tip.on{border:0;border-radius:22px;margin:6px 0 14px;background:linear-gradient(150deg,hsl(var(--h) 66% 32%),hsl(var(--h) 60% 12%));box-shadow:0 14px 30px #0008}.tips .tip.on+.tip{border-top:0}
+.tips .on .ttl{padding:22px 20px 8px}.tips .on .ttl::after{content:"\2212"}.on .ttl b{font-size:26px;color:var(--gold)}.tips .on p{padding:0 20px 20px;font-size:18px}
+.ticket{background:var(--gold);mask:radial-gradient(circle 14px at 0 50%,#0000 96%,#000) intersect,radial-gradient(circle 14px at 100% 50%,#0000 96%,#000);color:#2e0b10;border-radius:18px;padding:26px 34px}
+.ticket p{font:600 18px/1.45 Figtree,system-ui,sans-serif}
+.chap{scroll-margin-top:18px}.chap h2{font-size:30px}.jump{justify-content:center}.jump button{border-color:hsl(var(--h) 50% 45%);background:hsl(var(--h) 60% 18%)}
+.dark{--pl:hsl(var(--h) 70% 50%);--pi:var(--gold);background:radial-gradient(circle at 50% 0,hsl(var(--h) 75% 30%),#0a0204 58%);box-shadow:0 0 44px hsl(var(--h) 80% 40%/.45)}.dark::before{border-color:hsl(var(--h) 80% 58%)}.dark h2{font-size:34px;color:#fff0e2}.dark>*{position:relative}
+.stack2{position:relative;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;margin:-14px -18px -30px;padding:14px 18px 44px}.stack2::-webkit-scrollbar{display:none}
+.stack2>section{flex:none;width:100%;align-content:start}.stack2>section:first-of-type{width:calc(100% - 14px);margin-right:14px;z-index:1;scroll-snap-align:center;--pl:var(--gold);--pi:var(--gold)}.stack2>.dark{position:sticky;right:0}
+.snap2{position:absolute;left:100%;top:0;width:calc(100% - 36px);height:1px;scroll-snap-align:end}
+.plain{border:0;background:none;color:var(--soft);font-size:15px}
+.chh{display:grid;gap:6px}
+.deal{position:relative;overflow:hidden;width:100%;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:20px;text-align:left;padding:20px 22px;border:0;border-radius:22px;background:linear-gradient(120deg,#ffe0a3,#efb45e 60%,#e0934a);color:#2e0b10;box-shadow:0 12px 34px hsl(var(--h) 90% 45%/.5),inset 0 1px 0 #fff8}
+.deal b{display:block;font:600 25px/1.12 "Playfair Display",Georgia,serif}.deal small{display:block;margin-top:5px;font-size:15px;line-height:1.35;color:#4a1a14}
+.deal:active{transform:scale(.98)}
+.fan{position:relative;display:block;width:66px;height:78px}.fan i{position:absolute;left:10px;top:6px;width:46px;height:66px;border-radius:8px;border:1px solid #efc078;background:linear-gradient(160deg,hsl(var(--h) 68% 34%),hsl(var(--h) 62% 15%));transform-origin:50% 110%;box-shadow:0 3px 8px #0006;transition:transform .25s}
+.fan i:nth-child(1){transform:rotate(-17deg)}.fan i:nth-child(3){transform:rotate(17deg)}.deal:active .fan i:nth-child(1){transform:rotate(-28deg)}.deal:active .fan i:nth-child(3){transform:rotate(28deg)}
+.fan .ico{position:static;width:32px;opacity:1;stroke-width:2;display:block;margin:15px auto 0}
+.deal.sm{padding:13px 18px;gap:14px;border-radius:18px;border:1.5px solid var(--gold);background:linear-gradient(120deg,hsl(var(--h) 66% 33%),hsl(var(--h) 60% 17%));color:#fff0e2;box-shadow:0 8px 22px hsl(var(--h) 80% 35%/.35)}.deal.sm b{font-size:20px;color:var(--gold)}.deal.sm small{margin-top:2px;color:#f3dccb}
+.sm .fan{width:42px;height:46px}.sm .fan i{left:9px;top:5px;width:25px;height:36px;border-radius:5px}
+.deckv{padding-top:0;gap:12px;padding-bottom:40px}.dcard p{font-size:18px!important}.dtop,.dnav{display:flex;justify-content:space-between;align-items:center;gap:12px}.dnav button{min-width:112px}.dnav span{color:var(--soft)}
+.bar{height:4px;border-radius:9px;background:var(--glass)}.bar i{display:block;height:100%;border-radius:9px;background:var(--gold)}
+.dcard{position:relative;width:100%;min-height:min(46vh,380px);border:0;border-radius:26px;padding:28px 24px;display:grid;align-content:center;justify-items:center;gap:14px;text-align:center;touch-action:pan-y;background:radial-gradient(circle at 50% 0,hsl(var(--h) 72% 38%),hsl(var(--h) 62% 13%) 78%);box-shadow:0 20px 44px #000a,0 0 40px hsl(var(--h) 80% 40%/.3)}
+.dcard::before{content:"";position:absolute;inset:9px;border:1px solid var(--gold);border-radius:19px;opacity:.6;pointer-events:none}
+.dcard .ico{position:static;width:84px;opacity:.95}.dcard small{font-size:15px;color:var(--gold)}.dcard b{font:600 34px/1.12 "Playfair Display",Georgia,serif;text-wrap:balance}.dcard p{font-size:19px;line-height:1.5}.dcard em{font-style:normal;font-size:14px;color:var(--soft)}
+.dcard.on{background:linear-gradient(160deg,hsl(var(--h) 66% 30%),hsl(var(--h) 60% 11%))}.dcard.on b{font-size:28px;color:var(--gold)}.dtop span{color:var(--soft)}.dacts .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.dacts .row button{font-size:14px;line-height:1.25;padding:6px}.dacts [aria-pressed=true]{color:var(--gold);font-weight:600}
+.dflip{animation:turn .35s ease-out}.dnext{animation:dn .25s ease-out}.dprev{animation:dp .25s ease-out}@keyframes dn{from{transform:translateX(60px) rotate(3deg);opacity:0}}@keyframes dp{from{transform:translateX(-60px) rotate(-3deg);opacity:0}}
+@media(max-width:500px){.tiles .sec:last-child:nth-child(odd){grid-column:1/-1}}
+.num{position:absolute;left:16px;top:10px;font:600 21px "Playfair Display",Georgia,serif;font-variant-numeric:lining-nums;color:var(--gold)}.tiles .sec{min-height:122px}
+#nav button{white-space:nowrap}.pt{padding-top:6px}
+h1,h2,h3,.dcard b,.deal b{font-variant-numeric:lining-nums}
+.find input{border-radius:99px;padding:14px 20px}.res{background:linear-gradient(110deg,hsl(var(--h) 60% 30%),hsl(var(--h) 60% 14%));padding:13px 18px}.res span{font-size:15px}
+.tmsg:empty{display:none}.tmsg{font-size:15px}.dtop{gap:8px}.dtop button{padding:10px 13px;font-size:15px}.dtop [aria-pressed=true]{background:var(--gold);color:#2a0d12;font-weight:600}
+.dcard p.scene{font:600 23px/1.35 "Playfair Display",Georgia,serif!important}.choice{text-align:center;min-height:58px;font-size:17px;border-color:hsl(var(--h) 50% 50%);background:hsl(var(--h) 55% 18%)}div.dcard{min-height:min(40vh,330px)}
+nav.snd{padding-right:72px}.snd button{font-size:14px}
+.hedit{display:grid;gap:10px;width:100%}.hedit div{display:flex;gap:6px}.hedit textarea{flex:1;resize:none;line-height:1.35;padding:12px 10px}.hedit button{flex:none;padding:8px;border:0;background:none;font-size:14px;color:var(--soft)}.dark .row{width:100%}
+.mid{font-size:22px;margin-top:20px}.says{font-weight:600}.guess{padding:18px}.guess .big small{display:block;font:400 14px/1.4 Figtree,sans-serif;color:var(--gold)}
+.guess [aria-pressed=true],.box [data-a=me][aria-pressed=true]{background:var(--gold);color:#2a0d12;border-color:var(--gold);font-weight:600}.guess button{padding:10px;font-size:15px}
+.tick{display:flex;gap:14px;align-items:center;min-height:46px;overflow-wrap:anywhere;cursor:pointer}.tick input{flex:none;width:24px;height:24px;accent-color:var(--gold);margin:0}.box h3{color:var(--gold);font-size:18px}
+#t-code{font:13px/1.4 ui-monospace,monospace;overflow-wrap:anywhere}
+.nextg{padding:22px 20px;border-color:var(--line)}
+.tiles .sec{overflow:hidden;min-height:112px}.ico{position:absolute;right:10px;top:8px;width:52px;fill:none;stroke:var(--gold);stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round;opacity:.55}.tiles h3{position:relative}
+.hrt{width:.8em;height:.8em;fill:currentColor}
+.pic{width:92px;height:92px;border-radius:50%;object-fit:cover;border:3px solid currentColor;outline:1px solid currentColor;outline-offset:4px;margin:6px auto;display:block}
+.mono{display:grid!important;place-items:center;font:italic 500 50px/1 "Playfair Display",Georgia,serif;padding-bottom:6px}
+.cor{position:absolute;display:grid;justify-items:center;font:600 25px/.95 "Playfair Display",Georgia,serif;gap:3px}.cor .hrt{width:16px;height:16px}.tl{left:16px;top:16px}.br{right:16px;bottom:16px;transform:rotate(180deg)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,190px));justify-content:center;padding:12px 6px}
+.mini{position:relative;aspect-ratio:5/7;border:0;border-radius:16px;background:#fff4e9;color:#8a1024;display:grid;align-content:center;justify-items:center;gap:4px;box-shadow:0 14px 30px #000a}.mini.her{transform:rotate(-4deg)}.mini.him{transform:rotate(4deg) translate(-6px,8px)}
+.mini .pic{width:68px;height:68px}.mini .mono{font-size:36px}.mini b{font:600 23px/1.1 "Playfair Display",Georgia,serif;overflow-wrap:anywhere}.mini .cor{font-size:20px}.mini .tl{left:10px;top:10px}.mini .br{right:10px;bottom:10px}.mini small{font-size:14px}
+.pcard{position:relative;border-radius:26px;padding:34px 22px 64px;text-align:center;box-shadow:0 20px 44px #000b,inset 0 0 0 8px var(--pb),inset 0 0 0 9px var(--pl);background:var(--pb);color:var(--pi)}
+.front{--pb:#fff4e9;--pl:#c9808a;--pi:#8a1024;--pt:#3a0a14}
+.back{--pb:#7a1022;--pl:#efc078;--pi:#efc078;--pt:#fff0e2;background:repeating-linear-gradient(45deg,#0000 0 15px,#ffffff0b 15px 16px),repeating-linear-gradient(-45deg,#7a1022 0 15px,#861a2c 15px 16px)}
+.turn{animation:turn .5s ease-out}@keyframes turn{from{transform:perspective(900px) rotateY(80deg)}}
+.pcard h1{font-size:clamp(42px,13vw,62px);overflow-wrap:anywhere}.pcard h1 small{display:block;font:400 17px/1.4 Figtree,sans-serif}.pcard h1 #who::first-letter{text-transform:uppercase}
+.ans{list-style:none;margin:6px 0;padding:0;display:flex;flex-wrap:wrap;gap:4px 10px}.ans li{flex:1 1 calc(50% - 10px)}.ans .wide{flex-basis:100%}
+.ans li{border-top:1px solid color-mix(in srgb,var(--pl) 55%,transparent)}
+.nt{border:0;background:none;width:100%;padding:12px 4px;display:grid;align-content:center;gap:2px;color:var(--pt)}.nt small{font-size:14px;color:var(--pi)}.nt span{font:italic 500 21px/1.25 "Playfair Display",Georgia,serif;overflow-wrap:anywhere}.fav .nt span{font-size:27px}.nt .hrt{color:var(--pi);margin-right:8px}
+.tools{padding-bottom:12px}.tools button,.flip{background:none;border-color:var(--pl);color:var(--pi);font-size:15px}.flip{justify-self:center;border-radius:99px;padding:10px 22px}
+.pcard textarea{background:#fff;color:#3a0a14;margin:12px 0 8px}.blank{font:italic 500 22px/1.35 "Playfair Display",Georgia,serif;color:var(--pt);padding:14px 10px}
+.big{font:600 23px/1.25 "Playfair Display",Georgia,serif}.ask{background:linear-gradient(140deg,#8a1a2a88,#2e0b1088)}
+.moms button{padding:10px 8px}.moms [aria-pressed=true]{background:#8a1a2a}.found{list-style:none;margin:0;padding:0;display:grid;gap:12px;font:italic 500 20px/1.3 "Playfair Display",Georgia,serif}.found small{display:block;font:400 14px/1.4 Figtree,sans-serif;color:var(--gold)}
+.file{position:relative;display:grid;place-items:center;min-height:46px;border:1px solid var(--line);border-radius:14px;background:var(--glass);padding:10px 16px;cursor:pointer}.file input{position:absolute;inset:0;opacity:0;cursor:pointer}.file:focus-within{outline:3px solid var(--gold)}
+.two{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.two .sheet{display:grid;gap:14px;align-content:space-between}.two .sheet ul{margin:0}.sheet button{background:#8a1a2a;color:#fbeee4;border:0}
+.plan{font:600 24px/1.3 "Playfair Display",Georgia,serif;color:var(--gold)}
+.pickone [aria-pressed=true]{background:#8a1a2a}
+.sheet{background:#fbeee4;color:#2e0b10;border-radius:20px;padding:24px}
+.sheet ul{margin:14px 0 0;padding-left:20px;display:grid;gap:9px}
+.box{border:1px solid var(--line);border-radius:20px;background:var(--glass);padding:20px;display:grid;gap:14px}
+.notes{list-style:none;margin:0;padding:0;display:grid}
+.notes li{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding:6px 0;overflow-wrap:anywhere}
+.notes li span{flex:1}.notes button{flex:none;border:0;background:none;color:var(--soft);padding:8px}
+textarea,input{width:100%;background:#0003;border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{font-size:15px;border-radius:99px}
+nav{position:fixed;z-index:2;bottom:0;left:0;right:0;background:#0d0405;border-top:1px solid var(--line);display:flex;justify-content:center;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px))}
+nav button{flex:1;max-width:140px;border:0;background:none;padding:8px 2px;font-size:15px;color:var(--soft)}
+nav [aria-current=page]{color:var(--gold);font-weight:600}
+.pick{display:grid;gap:8px;border-bottom:1px solid var(--line);padding-bottom:14px}
+.pick button[aria-pressed=true]{background:var(--gold);color:#2a0d12;border-color:var(--gold)}
+#lock{position:fixed;inset:0;z-index:9;background:var(--bg);display:grid;place-items:center;padding:24px}
+#lock form{display:grid;gap:14px;width:min(100%,320px);text-align:center}
+</style>
+<main id="app"></main>
+<nav id="nav" aria-label="Main"></nav>
+<div id="lock" hidden><form id="lockf"><h2>Just for you two</h2><input id="passcode" type="password" inputmode="numeric" autocomplete="off" aria-label="Passcode" placeholder="Passcode"><button class="go">Open</button><p id="lockmsg" class="soft" role="status"></p><button type="button" id="forgot">Forgot it? Erase and start over</button></form></div>
+<script type="application/json" id="content">{
+ "title": "4 Lovers",
+ "storageKey": "candlelight-after-dark-v1",
+ "guides": [
+  {
+   "id": "massage",
+   "name": "Intimate massage",
+   "hue": 22,
+   "sub": "Oil, skin and a very obvious destination",
+   "intro": "You're not a spa. You're the reason they can't concentrate. Put a towel down, take your clothes off too and use a lot of oil.",
+   "reminders": [
+    "Both naked, towel down, lots of oil",
+    "Slide with your body, not just hands",
+    "Every stroke lands a little higher",
+    "Hand over hand, never ending",
+    "Close, then back to the thighs",
+    "They receive. Hands down",
+    "Lube inside, oil outside"
+   ],
+   "turnItUp": [
+    "Candles everywhere, phones nowhere",
+    "Warm oil, slow playlist, no clock",
+    "Slip into the oil with them",
+    "Kiss every spot your hands just left",
+    "Let it turn into a wrestling match",
+    "Finish in a hot shower together"
+   ],
+   "tonight": "Oil on your chest first, not your hands. Start there and see how long you both last.",
+   "chapters": [
+    {
+     "name": "Begin",
+     "cards": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Get closer",
+     "cards": [
+      3,
+      4,
+      7
+     ]
+    },
+    {
+     "name": "Hands only",
+     "cards": [
+      5,
+      6
+     ]
+    },
+    {
+     "name": "Play",
+     "cards": [
+      10,
+      8,
+      12,
+      13
+     ]
+    },
+    {
+     "name": "End it well",
+     "cards": [
+      9,
+      11
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "title": "You're naked too",
+     "text": "They're face down and can't see you, but they can feel you. Straddle them. Let your skin do half the talking."
+    },
+    {
+     "title": "Use your whole body",
+     "text": "Oil your chest and stomach and slide along their back, slowly, from hips to shoulders. Your hands can rest. This is the part they'll bring up later."
+    },
+    {
+     "title": "Work the hips and the ass",
+     "text": "Deep, slow circles with your palms and forearms. Most people carry the day there, and it wakes up everything nearby."
+    },
+    {
+     "title": "Drift on purpose",
+     "text": "Every long stroke up the thigh ends a little higher. By the fourth one they're moving to meet you. Don't mention it. Just keep the pace."
+    },
+    {
+     "title": "Turn them over",
+     "text": "Say, \"Turn over. Eyes closed.\" Chest, stomach, inner thighs, and brush past everything once. Then come back and don't brush past it."
+    },
+    {
+     "title": "For him: hands only",
+     "text": "Plenty of oil. Long strokes, base to tip, one hand following the other so it never ends. Then slow twists over the head. Bring him close, back off, and go back to his thighs."
+    },
+    {
+     "title": "For her: hands only",
+     "text": "Cup all of her with a warm palm and hold. Then slow strokes along the outer lips, a light circle around the clitoris, over and over. Use proper lube for anything inside."
+    },
+    {
+     "title": "Make them receive",
+     "text": "If they reach for you, put their hands back down. \"Not yet. This is yours.\" Some people have never been touched without having to give it back."
+    },
+    {
+     "title": "Change the temperature",
+     "text": "Warm oil, then a cool breath. An ice cube along the spine followed by your mouth. Contrast makes skin pay attention again."
+    },
+    {
+     "title": "Finish or don't",
+     "text": "Ask, \"Do you want to finish like this, or do you want me?\" Either answer wins. If it's you, wipe the oil off before a latex condom goes on."
+    },
+    {
+     "title": "Write on their back",
+     "text": "Trace one word in oil with your fingertip. If they guess it, they choose where your hands go next. Start with something innocent. Don't stay there."
+    },
+    {
+     "title": "The hot towel ending",
+     "text": "A towel soaked in warm water, wrung out and tested on your own wrist. Lay it over them, wipe the oil away slowly, then kiss the clean skin. It feels wildly expensive and costs nothing."
+    },
+    {
+     "title": "Map each other",
+     "text": "Kiss ten places slowly: behind the knee, the wrist, the hip bone, the back of the neck. They give each a number from one to ten. Anything over an eight gets visited weekly."
+    },
+    {
+     "title": "Trade playlists",
+     "text": "Each of you makes five songs that sound like how you want to be touched. Play theirs, not yours, and follow it."
+    }
+   ],
+   "icon": "\u003csvg class=\"ico\" viewBox=\"0 0 48 48\" aria-hidden=\"true\">\u003cpath d=\"M24 5c9 12 13 18 13 25a13 13 0 0 1-26 0c0-7 4-13 13-25Z\"/>\u003cpath d=\"M18 31a6 6 0 0 0 6 6\"/>\u003c/svg>",
+   "short": "Massage"
+  },
+  {
+   "id": "bj",
+   "name": "The BJ",
+   "hue": 350,
+   "sub": "For her: give the man what he came for",
+   "intro": "You already know how. So let's talk about the show. He's seen you be gentle. Tonight, let him see you enjoy yourself. Walk in, take hold of him and don't keep him waiting long.",
+   "reminders": [
+    "Get there. Lights on, eyes up",
+    "Sound, spit, mess. Wear it",
+    "Two hands, twist, meet your mouth",
+    "Underside of the head, light suction",
+    "Suck the sack, squeeze lightly",
+    "Count down from 30. The last 10 are the magic",
+    "Close? Lock in and don't change a thing"
+   ],
+   "turnItUp": [
+    "Lights low, music on, enjoy yourself out loud",
+    "Red lipstick, and no plans to keep it neat",
+    "Whipped cream, candlelight, zero dignity",
+    "Pick a spot in the house you've never used",
+    "Grin when you feel him react",
+    "Surprise him on an ordinary Tuesday"
+   ],
+   "tonight": "Say one line: \"Don't get up.\" Make a proper mess, then count him down from thirty. Turn it up for the last ten. He finishes on \"zero,\" not before.",
+   "chapters": [
+    {
+     "name": "Set the scene",
+     "cards": [
+      0,
+      1,
+      7,
+      20,
+      12
+     ]
+    },
+    {
+     "name": "Make a mess",
+     "cards": [
+      3,
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "name": "Hands, mouth, technique",
+     "cards": [
+      4,
+      5,
+      8,
+      6,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "name": "Tease and take control",
+     "cards": [
+      2,
+      21,
+      9,
+      22,
+      13
+     ],
+     "link": "count"
+    },
+    {
+     "name": "The finish",
+     "cards": [
+      10,
+      11
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "title": "Get to it",
+     "text": "You don't owe him a twenty-minute introduction. One look, one kiss on the way down, then take him in your mouth. The confidence of going straight there is its own tease."
+    },
+    {
+     "title": "Make it a performance",
+     "text": "Lights on. Hair up, or in his hand. Arch your back and give him the angle he loves. He's watching every second, so give him something to remember on Tuesday at work."
+    },
+    {
+     "title": "Be loud about it",
+     "text": "Moan with him in your mouth. He hears it and he feels it. Come up for air and tell him how good he feels, in your words, then go right back down."
+    },
+    {
+     "title": "Spit like you mean it",
+     "text": "Let it run down your chin and over your hand. Don't wipe it away. The mess is half of what he's looking at."
+    },
+    {
+     "title": "Two hands and a twist",
+     "text": "Both hands stacked, turning in opposite directions as your mouth comes down to meet them. Keep it slick. This is the one that makes him grab the sheets."
+    },
+    {
+     "title": "Live at the sweet spot",
+     "text": "Flat tongue against the underside of the head, lips sealed, a light pull of suction as you slide up. Short strokes, right there. Stay longer than he expects."
+    },
+    {
+     "title": "Take him deeper, your way",
+     "text": "Tilt your chin up, relax your jaw, breathe out as you go down. Hold for a second, then come up slowly. An inch more than usual is plenty. Depth is a flourish, not a requirement."
+    },
+    {
+     "title": "Change the scenery",
+     "text": "Him standing, you on a pillow. Him in a chair, you between his knees. Him driving himself crazy on the couch while you take over. The kitchen counts."
+    },
+    {
+     "title": "Suck and squeeze the sack",
+     "text": "Take one side into your mouth, wet and soft, and suck lightly while your hand keeps stroking. Then the other. Cup the whole sack and give it a slow, light squeeze, let go, squeeze again. Light is the word. He'll tell you if he wants more."
+    },
+    {
+     "title": "Take him to the edge, then don't",
+     "text": "When his thighs lock up, slow right down. Look at him. Smile. Start again. Twice is delicious. Three times and he'll agree to anything."
+    },
+    {
+     "title": "Finish big",
+     "text": "Tell him where you want it. Then lock in: same speed, same grip, eyes on his. Stay with him through all of it and ease off softly, because he's sensitive now."
+    },
+    {
+     "title": "Low battery? Short and sweet",
+     "text": "Not every night is a full show. Give what you've got. Five warm minutes, or your hand and a filthy whisper, still makes his week. And when it's just a no, it's a no, and he's still yours."
+    },
+    {
+     "title": "Wake-up call",
+     "text": "He's told you he'd love this, so plan it. Set a quiet alarm for fifteen minutes before his. Slide under the covers, warm hand first, then your mouth. By the time his alarm goes off, he's already having the best morning of his month."
+    },
+    {
+     "title": "Count him down",
+     "text": "Tell him, \"Not until I get to zero.\" Start at thirty, slow and steady, one stroke for every number. The last ten are where the magic happens: tighter, wetter, deeper, more suction. Count them slowly or right on the rhythm. Say \"zero\" and stay with him all the way through. Mouth full? Tap the numbers on his thigh."
+    },
+    {
+     "title": "Wear it",
+     "text": "Whipped cream or spit, all over him, then all over you. Lips, cheeks, chin. Rub him across your face and smear it. Let it drip onto your chest and leave it there. Then look up at him like that and smile."
+    },
+    {
+     "title": "Make it drip",
+     "text": "Go down, come up slowly and let a long string of spit hang between you. Don't break it. Let it fall, catch it with your hand and stroke it right back into him. Do it again, messier."
+    },
+    {
+     "title": "Tap him on your tongue",
+     "text": "Tongue out, eyes on his. Tap the head against it, slowly, a few times. Drag him over your lips and your cheek. It's playful, a little rude, and he won't look away."
+    },
+    {
+     "title": "Press just behind",
+     "text": "Two fingertips on the strip of skin behind his sack, firm and steady, while your mouth stays busy. Pulse it as he gets close. It makes the finish feel deeper."
+    },
+    {
+     "title": "Hot mouth, cold mouth",
+     "text": "A sip of warm tea, then go down. A sip of ice water, then go down. He never knows which one is coming, and you never warn him."
+    },
+    {
+     "title": "Between your breasts",
+     "text": "Plenty of lube or spit, press them around him and let him slide. Drop your chin and catch the head with your tongue each time it comes up."
+    },
+    {
+     "title": "His hands, your rules",
+     "text": "Put his hand in your hair yourself and show him how much. Or say, \"Hands behind your head,\" and stop every time he moves them. Both work. They're very different nights."
+    },
+    {
+     "title": "Talk with your mouth full of nothing",
+     "text": "Come up, keep stroking and say it plainly: \"I've been thinking about this since lunch.\" \"You taste good.\" \"Look what you did to my face.\" Then go back before he can answer."
+    },
+    {
+     "title": "Make him report",
+     "text": "\"Tell me how close you are, one to ten.\" Work him up to a nine, drop him to a six. He has to keep saying the number. You decide what happens when he says ten."
+    }
+   ],
+   "icon": "\u003csvg class=\"ico\" viewBox=\"0 0 48 48\" aria-hidden=\"true\">\u003cpath d=\"M4 23c7-10 13-12 20-7 7-5 13-3 20 7-7 12-13 14-20 14S11 35 4 23Z\"/>\u003cpath d=\"M4 23c8 2 13 0 20 1 7-1 12 1 20-1\"/>\u003c/svg>",
+   "short": "The BJ"
+  },
+  {
+   "id": "sex",
+   "name": "Sex itself",
+   "hue": 345,
+   "sub": "Start with the feeling, then pick a position",
+   "intro": "Forget positions for a minute. Great sex is two people paying close attention to each other and having a very good time. It can be slow, silly, sweaty, tender or filthy, sometimes all in one night. Get comfortable, get turned on, stay curious. Then pick a chapter and play.",
+   "reminders": [
+    "Want each other out loud",
+    "Lube within reach, always",
+    "Slow start, then follow what feels good",
+    "Her pleasure is part of the plan, start to finish",
+    "Breathe, look, talk, laugh",
+    "Switch it up whenever you feel like it",
+    "Stay close after"
+   ],
+   "turnItUp": [
+    "Blackout curtains, one candle, loud music",
+    "Leave a trail of clothes from the front door",
+    "Swap sides of the bed and see what changes",
+    "Roll over, tumble, keep laughing",
+    "Try the position you both think is ridiculous",
+    "Midnight snack, then round two"
+   ],
+   "tonight": "Build a menu together. One opener: massage or the BJ. One main: cowgirl, missionary or doggy. One extra: the rose. Whoever didn't choose picks the music.",
+   "chapters": [
+    {
+     "name": "Before any position",
+     "note": "Read these first. They work with everything that comes after.",
+     "cards": [
+      46,
+      17,
+      47,
+      18,
+      48,
+      49,
+      19
+     ]
+    },
+    {
+     "name": "Rhythm and play",
+     "note": "Good in any position.",
+     "cards": [
+      5,
+      7,
+      50,
+      8,
+      12,
+      13,
+      16
+     ],
+     "link": "count"
+    },
+    {
+     "name": "Cowgirl",
+     "note": "Grind, bounce, twerk, repeat.",
+     "cards": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      44
+     ]
+    },
+    {
+     "name": "Reverse cowgirl",
+     "note": "Start slow, then shake it.",
+     "cards": [
+      2,
+      45,
+      40,
+      41,
+      42,
+      43
+     ]
+    },
+    {
+     "name": "Missionary",
+     "note": "Pillow under her hips, rock, stay close.",
+     "cards": [
+      20,
+      0,
+      21,
+      1,
+      22
+     ]
+    },
+    {
+     "name": "Doggy",
+     "note": "Start shallow and let her push back first.",
+     "cards": [
+      23,
+      24,
+      25,
+      3
+     ]
+    },
+    {
+     "name": "The BJ, mid-sex",
+     "note": "To open, to reset or to finish.",
+     "cards": [
+      26,
+      11,
+      27
+     ]
+    },
+    {
+     "name": "The rose and other toys",
+     "note": "On low, centered and held still.",
+     "cards": [
+      28,
+      29,
+      30,
+      6
+     ]
+    },
+    {
+     "name": "Massage",
+     "note": "Before, during or after.",
+     "cards": [
+      31,
+      32,
+      33
+     ]
+    },
+    {
+     "name": "When and where",
+     "note": "Same two people, brand new night.",
+     "cards": [
+      4,
+      9,
+      10,
+      14,
+      15
+     ],
+     "link": "after"
+    }
+   ],
+   "cards": [
+    {
+     "title": "Missionary, moved up",
+     "text": "He slides a few inches higher so the base of him presses her clitoris, then rocks instead of thrusting. Slow. It feels like nothing for a minute, and then it really doesn't."
+    },
+    {
+     "title": "Edge of the bed",
+     "text": "She's on her back, hips at the edge. He stands. Her ankles on his shoulders or her knees held wide. His hands are free, so use them."
+    },
+    {
+     "title": "Find the angle first",
+     "text": "Lean forward a little, hands on his shins or thighs, and ease down slowly. He bends less this way, so start with small rocks and build from there. A hard slip at a bad angle can really injure him."
+    },
+    {
+     "title": "Flat on her stomach",
+     "text": "Legs together, a pillow under her hips, him over her. Tight, close, and his mouth is right by her ear. Say something."
+    },
+    {
+     "title": "Standing, with support",
+     "text": "Her hands on the wall, the counter or the shower rail that actually holds. Bend the knees. Silicone lube lasts under water, but it makes floors slick, so use a mat."
+    },
+    {
+     "title": "Stay in, stop moving",
+     "text": "Fully inside, completely still. She squeezes around him. He pulses back. Look at each other and see who gives in first."
+    },
+    {
+     "title": "Toy in the middle",
+     "text": "A small vibrator between you, against her clitoris, while he's inside. He feels it too. Everybody benefits."
+    },
+    {
+     "title": "Count it out",
+     "text": "Nine shallow, one deep. Then eight and two. Keep going down. By the time you're at five and five, nobody can count."
+    },
+    {
+     "title": "Talk through it",
+     "text": "Say what you see, what you feel and what's coming next. Present tense. Low voice. If you're shy, just say, \"Tell me how that feels.\""
+    },
+    {
+     "title": "The quickie, done properly",
+     "text": "Seven minutes, one position, clothes shoved aside. Agree she'll get hers tonight or right then with a hand. Then go back to the party."
+    },
+    {
+     "title": "Go again, differently",
+     "text": "Second round is slower and lazier. Side by side, half asleep, nobody chasing anything. It's often the better one."
+    },
+    {
+     "title": "Stop and go down",
+     "text": "Right in the middle, pull out, go down on them for a minute, then come back in. It interrupts the rhythm in the best way. Either of you can call it."
+    },
+    {
+     "title": "Freeze",
+     "text": "Either of you may say \"freeze\" at any moment. Nobody moves. Look at each other, breathe, feel everything. The one who called it says when to start again."
+    },
+    {
+     "title": "Three songs, three positions",
+     "text": "Make a three-song playlist: slow, slower, then not slow at all. New song, new position. You're not allowed to discuss it, just move each other."
+    },
+    {
+     "title": "New address",
+     "text": "The guest room, the couch, a hotel twenty minutes away. A different ceiling does more than people think."
+    },
+    {
+     "title": "Reverse the clock",
+     "text": "If you're night people, try noon. If it's always the weekend, take a Wednesday morning. Tired sex and rested sex are different sports."
+    },
+    {
+     "title": "Slow it to a crawl",
+     "text": "One hour, no goal, breathing together, barely moving. It sounds boring until about minute fifteen."
+    },
+    {
+     "title": "Start before the bedroom",
+     "text": "A look across the kitchen. A hand on the lower back as you pass. \"I want you later.\" By the time you close the door, you're both already in it."
+    },
+    {
+     "title": "Ask for the flavor",
+     "text": "\"Slow, playful or filthy?\" One question, one word back, and now you're having the same night. It's a much better opener than \"so... you want to?\""
+    },
+    {
+     "title": "Think of it as a menu",
+     "text": "Sex isn't one act with a warm-up. It's a massage, a mouth, two positions, a toy, a laugh, a second helping. Order in any sequence you like and go back for what was good."
+    },
+    {
+     "title": "Missionary: set it up right",
+     "text": "Firm pillow under her hips, his weight on his forearms, chests touching. You get mouths, eyes and necks all at once. No other position gives you that much of each other."
+    },
+    {
+     "title": "Missionary: her legs run the show",
+     "text": "Knees pulled up brings him deeper. Ankles crossed behind his back pulls him close. Legs straight and together makes everything tighter. Move them mid-stroke and watch his face change."
+    },
+    {
+     "title": "Missionary: use the closeness",
+     "text": "Kiss through it. Bite a shoulder gently. Lace your fingers over her head. Say what you feel straight into their ear. This is the position for saying things."
+    },
+    {
+     "title": "Doggy: find the angle",
+     "text": "Chest down and back arched goes deep. Up on her hands is gentler. Up on her knees with her back against his chest is close and slow. Start shallow, because the first minute decides how good the rest is."
+    },
+    {
+     "title": "Doggy: let her drive first",
+     "text": "He holds still, hands on her hips, and she rocks back at her own speed. It's a fantastic view and she gets the depth exactly right. Then he takes over from her rhythm, not his own."
+    },
+    {
+     "title": "Doggy: give your hands a job",
+     "text": "Hold her hips, run a palm up her spine, reach around to her clitoris. A handful of hair at the roots or a playful smack if she's into it. Lean down and kiss her neck so it never feels far away."
+    },
+    {
+     "title": "Open with the BJ",
+     "text": "A few minutes, no finish line. It gets him hard, gets him wet and gets you both grinning. Stop while he's still enjoying it, climb up and slide right on."
+    },
+    {
+     "title": "Save it for the ending",
+     "text": "He's close, you switch, and he finishes in your mouth or wherever you two like. If you've just come from sex, a quick wipe first is fair play."
+    },
+    {
+     "title": "Meet the rose",
+     "text": "It pulls with little pulses of air, so you don't rub it around. A drop of water-based lube, center the opening over her clitoris, lowest setting, hold it still. Then let her find the click she likes. It can be fast, so don't blink."
+    },
+    {
+     "title": "The rose while he's inside",
+     "text": "Doggy, spooning or her on top leave the most room for it. She holds it in place and he keeps his strokes slow and steady so it stays put. Prepare for her to tighten around him. That part is for both of you."
+    },
+    {
+     "title": "Hand him the rose",
+     "text": "He holds it, she gives the directions: up a notch, down a notch, right there. Lift it off for a kiss, then bring it back. When she's too sensitive, take a break. It's outside only, and it gets washed after."
+    },
+    {
+     "title": "Massage your way in",
+     "text": "Ten minutes of oil on the back, hips and thighs. Let your body follow your hands until you're lying along them. Wipe the oil off before a latex condom and use proper lube for the rest."
+    },
+    {
+     "title": "Massage while you're inside",
+     "text": "Her flat on her stomach, him over her, moving slowly with his thumbs working her shoulders. Or her on top, palms kneading his chest. Two good things at once, and nobody's in a hurry."
+    },
+    {
+     "title": "Rub them down after",
+     "text": "Warm hands on the lower back, the thighs, the feet. Everything's still humming. Half the time it puts them to sleep, and the other half it starts round two."
+    },
+    {
+     "title": "Saddle up slowly",
+     "text": "Climb on, hover, and slide him along you without letting him in yet. Smile. Then sink down an inch at a time and enjoy the look on his face. You've got the best seat in the house."
+    },
+    {
+     "title": "Grind, bounce, twerk",
+     "text": "Three moves, one ride. Grind forward and back to keep your clitoris pressed against him, that one's for you. Bounce for the rhythm. Then lean forward, hands on his chest, and shake your butt while he's inside. Rotate through all three and watch him lose track of time."
+    },
+    {
+     "title": "Lean and find your spot",
+     "text": "Sit tall for deep. Lean forward with your hands on his chest for more friction up front. Lean back on his thighs and he hits the front wall. Play with all three like you're tuning a radio."
+    },
+    {
+     "title": "Put on a show",
+     "text": "Hands in your hair, back arched, moving to the music. Wear his shirt open, or a cowboy hat if you own one. If you don't own one, tonight you have a reason to."
+    },
+    {
+     "title": "Cowboys, you've got a job",
+     "text": "Hands on her hips to help her rhythm, then up to her breasts, then everywhere. Bend your knees and plant your feet so she has something to lean on. Meet her halfway with little thrusts from below."
+    },
+    {
+     "title": "Legs tired? Tag him in",
+     "text": "Fold down onto his chest and stay close. He holds your hips, plants his feet and takes over from underneath while you kiss. It's a pit stop, and it might be the best part."
+    },
+    {
+     "title": "Turn around without getting off",
+     "text": "Swing one leg over at a time and spin slowly while he stays inside. Somebody will wobble. Somebody will laugh. If he slips out, that's just an excuse to climb on twice."
+    },
+    {
+     "title": "Enjoy the view",
+     "text": "He's looking at your back, your hips, all of it, and he's a very happy man. Roll slowly, look over your shoulder and wink. Yes, actually wink."
+    },
+    {
+     "title": "Reach down",
+     "text": "This way around, your hands are completely free and so is your clitoris. Fingers or the rose, right where you want it, while you ride at your own pace. Reach a little lower and give his balls some gentle attention too."
+    },
+    {
+     "title": "Take it to the chair",
+     "text": "He sits on a sturdy chair or the edge of the bed, you sit in his lap facing out, feet on the floor. Much easier on the knees, great leverage, and he can kiss your neck. Put it in front of a mirror for extra credit."
+    },
+    {
+     "title": "Eight seconds",
+     "text": "Rodeo rules. You ride, he tries to stay cool and keep a straight face for eight seconds. Then sixteen. Loser makes breakfast. Nobody has ever really lost this game."
+    },
+    {
+     "title": "Twerk on him",
+     "text": "This is the position it was made for. Hands on his shins, back arched, knees wide, and make it shake. Small and quick feels amazing, big and slow looks amazing. Keep him deep while you do it so he doesn't slip out, and put on a song with some bass."
+    },
+    {
+     "title": "What makes it good",
+     "text": "It isn't stamina or gymnastics. It's being wanted, being relaxed and being paid attention to. Get those three right and the most basic position in the world feels incredible."
+    },
+    {
+     "title": "Get out of your head",
+     "text": "If you catch yourself thinking about how you look or how you're doing, come back to one thing you can feel: their skin, their breath, the heat of them. Do that as many times as you need. That's the whole trick."
+    },
+    {
+     "title": "Follow the good",
+     "text": "When something makes one of you gasp, that's your map. Stay there a while. Nobody gets a prize for getting through every position on the list."
+    },
+    {
+     "title": "Her pleasure, all the way through",
+     "text": "Penetration alone doesn't get many women there, so keep a hand, a toy or a good grind on her clitoris in every position you try. When she's having the time of her life, so is he."
+    },
+    {
+     "title": "Count it down together",
+     "text": "When you're both getting there, one of you starts at thirty. One stroke, one number. At ten, turn it up: deeper, closer, a hand or the rose on her clitoris. Say the last few together if you can still talk. Landing on zero at the same time is rare. Trying is the fun."
+    }
+   ],
+   "icon": "\u003csvg class=\"ico\" viewBox=\"0 0 48 48\" aria-hidden=\"true\">\u003ccircle cx=\"18\" cy=\"24\" r=\"13\"/>\u003ccircle cx=\"30\" cy=\"24\" r=\"13\"/>\u003c/svg>",
+   "short": "Sex"
+  },
+  {
+   "id": "her",
+   "name": "Going down on her",
+   "hue": 334,
+   "sub": "For him: you're good, now be dangerous",
+   "intro": "You know what works on her. Good. Now stop running the same routine like a commute. Keep the ending she loves and change everything that leads to it.",
+   "reminders": [
+    "New position, same patience",
+    "Light suction, slow pulses",
+    "Two fingers curling, tongue steady",
+    "Close, then leave, then return",
+    "Her hand in your hair is the wheel",
+    "Toys are teammates",
+    "When she says \"there,\" you live there"
+   ],
+   "turnItUp": [
+    "Meet her at the door and skip dinner",
+    "Candlelight, her favorite song, all night free",
+    "Find one new spot that makes her gasp",
+    "Hum along to the music. She'll feel it",
+    "Try it somewhere that isn't the bed",
+    "Come up smiling and go back for seconds"
+   ],
+   "tonight": "Kneel at the edge of the bed, pull her to you and say, \"I'm not in a hurry, and you're not going anywhere.\"",
+   "chapters": [
+    {
+     "name": "Set up",
+     "cards": [
+      0,
+      4
+     ]
+    },
+    {
+     "name": "Technique",
+     "cards": [
+      1,
+      2,
+      5,
+      9
+     ]
+    },
+    {
+     "name": "Tease her",
+     "cards": [
+      3,
+      7,
+      10
+     ]
+    },
+    {
+     "name": "After, and any time",
+     "cards": [
+      6,
+      11,
+      8
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "title": "Change how she's lying",
+     "text": "Edge of the bed with you kneeling on the floor. Standing with one leg over your shoulder. On her hands and knees with you behind. New angle, new nerves."
+    },
+    {
+     "title": "Use suction",
+     "text": "Seal your lips around the clitoris and pull, very lightly, in slow pulses, while your tongue moves underneath. Start softer than you think. Then let her ask."
+    },
+    {
+     "title": "Fingers with intent",
+     "text": "Two fingers, palm up, pressing the front wall in a steady \"come here.\" Your other palm rests low on her belly with gentle pressure. Tongue doesn't stop."
+    },
+    {
+     "title": "Bring her close and leave",
+     "text": "Get her right there, then kiss her thigh. Wait for the complaint. Go back. She'll be furious with you, and then she won't be."
+    },
+    {
+     "title": "Hand her the controls",
+     "text": "Put her hand in your hair and say, \"Show me.\" Then hold your tongue still and let her move you."
+    },
+    {
+     "title": "Invite a toy",
+     "text": "A small vibrator on the clitoris while your tongue works lower, or the reverse. It isn't competition. It's a very talented assistant."
+    },
+    {
+     "title": "Stay for another",
+     "text": "Some women can go again. After the first, back off to her thighs for a minute, then return very lightly. Ask, \"One more?\" and believe her answer."
+    },
+    {
+     "title": "Talk between strokes",
+     "text": "Come up, wet mouth, and tell her exactly what you love about it. Then go back before she can reply."
+    },
+    {
+     "title": "Do it when it isn't leading anywhere",
+     "text": "Tuesday, before work. Get up afterward, kiss her and make the coffee. She'll be thinking about it until dinner."
+    },
+    {
+     "title": "The tasting menu",
+     "text": "Three different things, one minute each: broad and slow, light suction, quick little flicks. Then ask her to rank them. You've just learned more in three minutes than most men do in a year."
+    },
+    {
+     "title": "Make her finish the story",
+     "text": "Ask about her day while you're down there. She has to keep talking. When she stops, you stop. See how far she gets past the morning meeting."
+    },
+    {
+     "title": "Hold her after",
+     "text": "When she's done, don't pull away. Rest a warm, still palm over all of her and leave it there while she comes down. It's a tiny thing, and it's the part she'll mention."
+    }
+   ],
+   "icon": "\u003csvg class=\"ico\" viewBox=\"0 0 48 48\" aria-hidden=\"true\">\u003cpath d=\"M24 42C10 34 10 18 24 6c14 12 14 28 0 36Z\"/>\u003cpath d=\"M24 42C6 42 3 28 5 20c6 1 10 4 12 8M24 42c18 0 21-14 19-22-6 1-10 4-12 8\"/>\u003c/svg>",
+   "short": "Going down"
+  },
+  {
+   "id": "face",
+   "name": "Sitting on his face",
+   "hue": 8,
+   "sub": "Facing his feet, exactly as heavy as he likes it",
+   "intro": "Turn around, look down the length of him and sit. You both know why you're up here. The view is yours, the weight is his to call, and nobody is being polite about it.",
+   "reminders": [
+    "Freshen up. A courtesy wipe counts",
+    "Flavored lube, very generously",
+    "Face his feet, come down slowly",
+    "Smother in short turns, with air every time",
+    "Grind, bounce, shake it, then settle on the spot",
+    "Your hands and mouth can reach him",
+    "His tap still means up, no exceptions"
+   ],
+   "turnItUp": [
+    "Put your song on and dance your way up there",
+    "Bring the good lube and a playful mood",
+    "Candle behind you, so he gets the silhouette",
+    "Shake it, laugh, settle in",
+    "Wear just the heels, or just his shirt",
+    "High five when you're done. You earned it"
+   ],
+   "tonight": "He lies back and says one word: \"light,\" \"heavy\" or \"everything.\" You give him exactly that.",
+   "chapters": [
+    {
+     "name": "Before you sit",
+     "cards": [
+      10,
+      11
+     ]
+    },
+    {
+     "name": "Take your seat",
+     "cards": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Smother him",
+     "cards": [
+      15,
+      16
+     ]
+    },
+    {
+     "name": "Hands and mouths",
+     "cards": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "name": "Play with him",
+     "cards": [
+      14,
+      7,
+      12,
+      13
+     ]
+    },
+    {
+     "name": "Change it up and finish",
+     "cards": [
+      8,
+      9
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "title": "Back up to him slowly",
+     "text": "Face his feet and let him watch you come down. Pause right above his mouth. Wait until his hands pull you the rest of the way."
+    },
+    {
+     "title": "His weight, his call",
+     "text": "He sets it. His hands on your hips say it all: pull down for more, a lift for less. If he wants all of you, give him all of you. That tap you two already use still means up."
+    },
+    {
+     "title": "Lean and change everything",
+     "text": "Sit upright and he gets deep. Lean forward onto his thighs and your clitoris slides right to his tongue. Two inches of lean is a completely different ride."
+    },
+    {
+     "title": "Ride it",
+     "text": "Slow grind, then little circles, then stay on the spot and rock. He holds his tongue out, firm and flat, and lets you use it as you please."
+    },
+    {
+     "title": "Your hands are free",
+     "text": "He's right there in front of you. Stroke him slowly while he works. If he loses focus, stop your hand until he remembers his job."
+    },
+    {
+     "title": "Fold forward",
+     "text": "Go all the way down and take him in your mouth. If it's too much to do both, take turns: one gives, one just feels. Trading beats multitasking."
+    },
+    {
+     "title": "Gentlemen, use your hands",
+     "text": "Spread her, grip her, hold her in place. A thumb or two fingers inside while your tongue stays on her clitoris. Hum. She'll feel it everywhere."
+    },
+    {
+     "title": "Make him earn it",
+     "text": "Hover just out of reach and ask, \"How badly do you want it?\" Wait for a real answer. Then sit."
+    },
+    {
+     "title": "Use the furniture",
+     "text": "He sits on the floor with his head back on the edge of the couch. You're standing or kneeling over him, with something solid to hold. Easier on your knees, better leverage too."
+    },
+    {
+     "title": "Finish where you are",
+     "text": "Don't climb off when you get close. Tell him, \"Stay right there,\" and take what you need. Lift for a breath after, then decide if you're done with him."
+    },
+    {
+     "title": "Freshen up first",
+     "text": "A quick shower is lovely. No time? Even a courtesy wipe goes a long way. Warm damp cloth or an unscented wipe, front to back. Now you can sit down without a single thought in your head."
+    },
+    {
+     "title": "Flavored lube, and be generous",
+     "text": "Not a polite little dab. Pour it on, everywhere his mouth is going, and let it get all over his face. Everything glides, it tastes like dessert and he'll go twice as long. Pick a sugar-free one made for oral."
+    },
+    {
+     "title": "Read to him",
+     "text": "Bring a book up there with you. Read out loud, in your best steady voice, while he does everything he can to ruin your concentration. Lose your place and he wins. You also win."
+    },
+    {
+     "title": "One song, no breaks",
+     "text": "Pick the song. He doesn't stop until it ends, and you don't get off. He'll have opinions about you choosing the long version. Ignore them."
+    },
+    {
+     "title": "Shake it up there",
+     "text": "Hover just above him and bounce, wiggle and shake it right over his face. Let him enjoy the show for a few seconds, then sit, grind slowly on his tongue and lift up to shake it again. Hands on his chest or thighs for balance. Bring a playlist."
+    },
+    {
+     "title": "Back it up and bury him",
+     "text": "Facing his feet, back up and sit all the way down until his face disappears in your butt. Settle for a slow count of three, give it a wiggle, then lift so he gets a real breath and you hear that happy groan. Then do it again. Short turns are what make it hot. His hands stay free, and one tap brings you straight up."
+    },
+    {
+     "title": "Gentlemen love being buried",
+     "text": "To him, this is heaven. He's surrounded by his lady: your weight, your warmth, your skin on every side and nowhere else he'd rather be. He loves the pause before you sit, the slow press down and the wiggle once you're there. You're never too much. Give him a breath between turns, and he'll be ready for the next one."
+    }
+   ],
+   "icon": "\u003csvg class=\"ico\" viewBox=\"0 0 48 48\" aria-hidden=\"true\">\u003cpath d=\"M8 36 5 15l11 8 8-14 8 14 11-8-3 21Z\"/>\u003cpath d=\"M9 41h30\"/>\u003c/svg>"
+  },
+  {
+   "id": "hj",
+   "name": "The HJ",
+   "hue": 38,
+   "sub": "Glorious, magical and wildly underrated",
+   "intro": "Somebody once decided this was a consolation prize. That somebody was never married to a woman with warm hands, too much lube and nowhere to be. You can see his face, you can whisper in his ear, and you control every single second. It's pure magic.",
+   "reminders": [
+    "More lube than you think, then more",
+    "Warm hands, no rush, good view of his face",
+    "Long strokes with a twist at the top",
+    "Thumb on the sweet spot under the head",
+    "Other hand always has a job",
+    "Whisper. Your mouth is free",
+    "Close? Same speed, same grip"
+   ],
+   "turnItUp": [
+    "Good lube, great music, wicked smile",
+    "Do it in front of the mirror",
+    "Movie night, one blanket, no plot",
+    "Silk gloves or a satin scarf, just for the first few minutes",
+    "Tell him what you did today, very casually",
+    "Take a bow when you're done"
+   ],
+   "tonight": "Tell him, \"Lie back. My hands are bored.\" Lube, one good song on repeat, then a countdown from thirty whispered in his ear.",
+   "icon": "\u003csvg class=\"ico\" viewBox=\"0 0 48 48\" aria-hidden=\"true\">\u003cpath d=\"M7 41 26 22l4 4L11 45Z\"/>\u003cpath d=\"m34 5 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z\"/>\u003cpath d=\"M14 8v6M11 11h6M42 32v6M39 35h6\"/>\u003c/svg>",
+   "chapters": [
+    {
+     "name": "Set the stage",
+     "note": "Two minutes of setup, a much better show.",
+     "cards": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "The moves",
+     "note": "Learn two. Rotate them. Look like a genius.",
+     "cards": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "name": "The magic",
+     "note": "This is where it stops being just a hand.",
+     "cards": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ]
+    },
+    {
+     "name": "The grand finale",
+     "note": "Build it, hold it, bring the house down.",
+     "cards": [
+      15,
+      17,
+      16
+     ],
+     "link": "count"
+    }
+   ],
+   "cards": [
+    {
+     "title": "Treat it like the main event",
+     "text": "This isn't the warm-up. Tonight it's the whole show, and you're the headliner. Say it plainly: \"Lie back. I want to use my hands on you.\" Watch how fast he lies back."
+    },
+    {
+     "title": "Lube is the whole secret",
+     "text": "A dry hand is a handshake. A slick one is a miracle. Pour it into your palm, warm it up, and keep the bottle close so you can add more without stopping. Water-based or silicone both work. Skip oil if a latex condom is coming later."
+    },
+    {
+     "title": "Get comfortable, get a view",
+     "text": "Lie beside him, kneel between his legs, or sit against the headboard with him leaning back on you. Pick a spot where your arm won't tire and you can see his face. His face is half the fun."
+    },
+    {
+     "title": "Start over the fabric",
+     "text": "Warm palm over his underwear, slow pressure, no hurry at all. Trace the shape of him. Let him get hard in your hand before anything comes off."
+    },
+    {
+     "title": "The long stroke, done beautifully",
+     "text": "Whole hand wrapped around him, base to tip, slow and slippery. Firm like a good hug, not a fist. Start slower than he wants. This one move, done well, could carry the entire night."
+    },
+    {
+     "title": "Add the twist",
+     "text": "As your hand reaches the top, turn your wrist and roll your palm over the head, then glide back down. Up, twist, down. It's a tiny change and it gets a very big reaction."
+    },
+    {
+     "title": "Two hands, no ending",
+     "text": "One hand slides up and off as the other starts at the base. Again and again, so it feels like one stroke that never finishes. Plenty of lube. This is the one that makes him say your name."
+    },
+    {
+     "title": "The little ring",
+     "text": "Make a ring with your thumb and finger, just below the head, and use short, light, quick strokes right there. It's the most sensitive inch he has. Use it like hot sauce."
+    },
+    {
+     "title": "Polish the crown",
+     "text": "Hold him steady with one hand. With the other, a slick open palm makes slow circles over the very top. It's intense, so give him a few seconds, go back to long strokes, then surprise him with it again."
+    },
+    {
+     "title": "Thumb on the sweet spot",
+     "text": "There's a soft spot on the underside, right beneath the head. Rest your thumb there and make slow little circles while the rest of your hand holds still. Quiet move, huge effect."
+    },
+    {
+     "title": "Give the other hand a job",
+     "text": "Cup his balls and roll them gently. Drag your nails lightly up his inner thigh. Press two fingers just behind the sack. Spread your hand on his chest and feel his heart going."
+    },
+    {
+     "title": "Your mouth is free, so use it",
+     "text": "This is the big advantage. Kiss him deeply while you stroke. Bite his ear. Tell him, in detail, what you're thinking. He gets your hand and your voice at the same time."
+    },
+    {
+     "title": "From behind him",
+     "text": "Press up against his back, chin on his shoulder, and reach around. It's close, it's a little bossy, and the angle feels like his own hand but so much better. Try it in the shower or in front of the mirror."
+    },
+    {
+     "title": "Let him give you a lesson",
+     "text": "Put his hand over yours and say, \"Show me.\" Feel the grip, the speed, the spot he always comes back to. Then take over and do it better than he does."
+    },
+    {
+     "title": "Dip in for a taste",
+     "text": "Lean down, give him one slow lick or a few seconds of your mouth, then go straight back to your hand. No warning, no pattern. He'll spend the whole time hoping for the next one."
+    },
+    {
+     "title": "The magician's pause",
+     "text": "When his breathing changes, slow down and loosen your grip until you're barely touching him. Smile. Wait. Then pick it back up. Do it two or three times and the ending gets bigger every time."
+    },
+    {
+     "title": "Bring the house down",
+     "text": "Ask him where he wants to finish, or decide for him: your hand, your chest, his stomach. When he's right there, keep the same speed and the same grip all the way through. Then soften to slow, light strokes until he twitches and laughs. Warm towel. Take a bow."
+    },
+    {
+     "title": "Count him down",
+     "text": "The best move for a countdown, because your mouth is free to say every number. Thirty to eleven: long, easy strokes. From ten: firmer grip, a twist on every number, your lips right by his ear. Slow the count or keep it on the beat. Zero, and keep going until he's done."
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "name": "Countdowns",
+   "hue": 232,
+   "sub": "Thirty seconds of trouble",
+   "intro": "A countdown turns the ending into an event. Everybody in the room knows what's coming and exactly when, and the waiting becomes the best part. Start at thirty. Build. Then come the last ten, and that's where the magic happens.",
+   "reminders": [
+    "Start at thirty, finish at zero",
+    "Thirty to eleven: steady, building",
+    "The last ten: turn up the intensity",
+    "Count slowly or right on the rhythm",
+    "Say it out loud, low and close",
+    "Zero means keep going, not stop",
+    "Missed it? Start again from ten"
+   ],
+   "turnItUp": [
+    "Candles lit, blow one out every ten",
+    "Count in a voice they've never heard",
+    "Pick a song and land zero on the drop",
+    "Skip a number and smile about it",
+    "Whisper the last five",
+    "Count in another language, badly"
+   ],
+   "tonight": "One of you says, \"Thirty,\" with no warning at all. The other one knows exactly what that means.",
+   "icon": "\u003csvg class=\"ico\" viewBox=\"0 0 48 48\" aria-hidden=\"true\">\u003ccircle cx=\"24\" cy=\"28\" r=\"15\"/>\u003cpath d=\"M24 13V7M19 6h10M36 16l3-3M24 28l6-8\"/>\u003cpath d=\"M24 28v0\"/>\u003c/svg>",
+   "chapters": [
+    {
+     "name": "How it works",
+     "note": "Three parts: the build, the last ten, and zero.",
+     "cards": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": "Ways to count",
+     "note": "Same thirty seconds, completely different nights.",
+     "cards": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "name": "Where to use it",
+     "note": "It goes with almost everything.",
+     "cards": [
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "name": "Make it a game",
+     "note": "For when you're both feeling playful.",
+     "cards": [
+      16,
+      17,
+      18
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "title": "Start at thirty",
+     "text": "Thirty gives you room to build. Wait until they're already close to close, say \"thirty\" out loud, and watch their whole body realize what's happening. Then take your time getting to ten."
+    },
+    {
+     "title": "Thirty to eleven: the build",
+     "text": "Steady and unhurried. One stroke, one lick or one roll of the hips for each number. Don't show off yet. You're winding the spring, and they can feel it getting tighter."
+    },
+    {
+     "title": "The last ten: the magic",
+     "text": "This is what the first twenty were for. Firmer grip, more pressure, deeper, wetter, closer. Add something you've been saving: a second hand, your voice in their ear, a toy. Every number should feel like more than the one before it."
+    },
+    {
+     "title": "Slow or on the beat",
+     "text": "Two ways to play the last ten. Stretch them, with a long breath between numbers, and the wait becomes delicious. Or lock every number to your rhythm so the count and the stroke are one thing. Both work. Pick by mood."
+    },
+    {
+     "title": "Zero means keep going",
+     "text": "Zero is the start of the finish, not the end of the work. Hold the same rhythm and pressure all the way through, then ease off slowly. If they need a few more seconds, give them a few more seconds."
+    },
+    {
+     "title": "The whisper",
+     "text": "Lips at their ear, barely any sound. Get quieter as the numbers get smaller, while your hands or hips do the opposite. By three they're holding their breath to hear you."
+    },
+    {
+     "title": "The slow ten",
+     "text": "Take thirty to eleven at normal speed, then slow the count way down. One number, one deep stroke, one breath. Ten seconds can last a full minute, and nobody will complain."
+    },
+    {
+     "title": "The steady ten",
+     "text": "No slowing, no tricks. The count stays right on the rhythm like a drum and only the intensity climbs. It's simple, it's hypnotic, and it's the most reliable way to land right on zero."
+    },
+    {
+     "title": "The step back",
+     "text": "Get to four, stop, smile and say, \"Eight.\" Do it once and it's cheeky. Do it twice and it's art. Then keep your word and take them all the way."
+    },
+    {
+     "title": "No voice needed",
+     "text": "Mouth busy? Tap the numbers on their thigh, squeeze their hand, or let them count while you work. Hearing their own voice fall apart around six is its own reward."
+    },
+    {
+     "title": "Different thing, every ten",
+     "text": "Thirty to twenty-one, hands. Twenty to eleven, mouth. Last ten, everything at once. Changing gears on the tens gives them something new to feel just as they've settled in."
+    },
+    {
+     "title": "With the BJ",
+     "text": "Hand and mouth together, one stroke per number. For the last ten, tighten your lips, add suction and let your hand twist. Tap the count on his thigh or have him say it out loud for as long as he can."
+    },
+    {
+     "title": "With the HJ",
+     "text": "The easiest place to learn it, because you can talk the whole time. Long strokes down to eleven, then a firmer grip and a twist at the top on every number. Keep your eyes on his."
+    },
+    {
+     "title": "Count her down",
+     "text": "Same tongue, same spot, same rhythm, with the numbers tapped on her hip. For most women the last ten should get a little firmer, not faster. And if she isn't there at zero, stay right where you are. She doesn't run on a clock."
+    },
+    {
+     "title": "During sex",
+     "text": "Either of you can call it. One number for each stroke, then closer and deeper from ten. In cowgirl, she counts and rides. In doggy, he counts and she pushes back on every number."
+    },
+    {
+     "title": "From his face",
+     "text": "She's facing his feet with a perfect view and both hands free. She counts out loud and strokes him on every number while he keeps his tongue busy. The last ten get loud. Lift for air whenever he taps."
+    },
+    {
+     "title": "Both on the clock",
+     "text": "Each of you gets the other close, then count together. Somebody will get there early. Somebody will laugh. The other one gets their very own thirty right after."
+    },
+    {
+     "title": "Surprise thirty",
+     "text": "Say it when they least expect it: in the shower, on the couch, in the middle of a massage. \"Thirty.\" No explanation. It becomes a private code, and one day you'll say it at dinner just to watch their face."
+    },
+    {
+     "title": "Missed zero? Good",
+     "text": "Bodies don't take orders. If they get there at twelve, cheer. If zero comes and goes, say, \"Again. From ten,\" and enjoy the second try. The countdown is a game, not a deadline."
+    }
+   ]
+  },
+  {
+   "id": "fore",
+   "name": "Foreplay",
+   "hue": 14,
+   "sub": "You know the route, so take a different one",
+   "intro": "You've memorized each other, which is lovely and also dangerous. When they can predict your next move, they stop paying attention. Break the pattern.",
+   "reminders": [
+    "Break your usual order",
+    "Tell them first, do it later",
+    "Watch and learn from each other",
+    "Blindfold plus waiting",
+    "\"Look in the mirror\"",
+    "Edge them, then start again",
+    "Fast and rough around the edges is allowed"
+   ],
+   "turnItUp": [
+    "Slow dance in the kitchen, in the dark",
+    "Send a photo of what you're wearing tonight. Just the hanger",
+    "Kiss like you're about to get caught",
+    "Strip poker, and play badly on purpose",
+    "Trade one secret for one piece of clothing",
+    "Make out in the car before you go inside"
+   ],
+   "tonight": "No going near your usual first three moves. If one of you slips, the other gets to give an order.",
+   "chapters": [
+    {
+     "name": "Before you touch",
+     "cards": [
+      1,
+      2,
+      10,
+      6
+     ]
+    },
+    {
+     "name": "Break the pattern",
+     "cards": [
+      0,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "name": "Games",
+     "cards": [
+      9,
+      11,
+      14
+     ]
+    },
+    {
+     "name": "Pace it",
+     "cards": [
+      7,
+      8
+     ]
+    },
+    {
+     "name": "A whole evening",
+     "cards": [
+      12,
+      13
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "title": "Skip your usual first move",
+     "text": "You have one. You both know what it is. Tonight begin anywhere else, and watch them wake up."
+    },
+    {
+     "title": "Say what you're going to do",
+     "text": "Low, in their ear, in detail. Then go back to what you were doing for ten minutes. Now they're waiting for it."
+    },
+    {
+     "title": "Send the message you'd usually delete",
+     "text": "Tell them the exact thing you've been picturing, in one line. Words are safer than photos, and often dirtier."
+    },
+    {
+     "title": "Watch each other",
+     "text": "Sit where you can both see. Touch yourselves, no helping. It's a little exposing and very instructive. Notice the speed and pressure. You'll use it later."
+    },
+    {
+     "title": "Take their sight away",
+     "text": "A scarf over the eyes. Then make them wait. Your mouth, a cold spoon, your breath, nothing at all. Not knowing is what does it."
+    },
+    {
+     "title": "Use the mirror",
+     "text": "Stand behind them. Make them look while your hands move. \"Watch.\" One word is enough."
+    },
+    {
+     "title": "Almost, in public",
+     "text": "A hand high on the thigh under the table. A sentence whispered at a party. Nothing anyone else would notice. Then behave perfectly until you're home."
+    },
+    {
+     "title": "Take it to the edge",
+     "text": "Bring them close with your hand, then stop. Kiss them. Begin again. By the third time the whole body is listening."
+    },
+    {
+     "title": "Or skip it entirely",
+     "text": "Some nights want no buildup at all. Against the door, clothes half on, lube in the pocket. Fast is a flavor too."
+    },
+    {
+     "title": "Red light, green light",
+     "text": "One of you calls it, the other's hands obey. Green, go. Red, freeze exactly where you are. The cruel part is where you choose to say red."
+    },
+    {
+     "title": "Nothing underneath",
+     "text": "Get dressed for dinner. Halfway through, lean over and mention what you're not wearing. Then ask them to pass the bread."
+    },
+    {
+     "title": "Lips off",
+     "text": "Get as close as you can without kissing. Breath, noses, almost. The first one to give in owes the other a favor, collected tonight."
+    },
+    {
+     "title": "A whole night with no intercourse",
+     "text": "Take it off the menu. Hands, mouths and toys only. You'll be amazed how creative two people get when the usual ending is gone."
+    },
+    {
+     "title": "Write it down",
+     "text": "Each of you writes a page about the best night you've had together, and reads it aloud in bed. Bring lube. You won't finish reading."
+    },
+    {
+     "title": "Dessert, no plates",
+     "text": "Strawberries, chocolate, whipped cream, a blindfold. They guess what it is before they're allowed to swallow. Serve the last course from anywhere above the waist."
+    }
+   ],
+   "icon": "\u003csvg class=\"ico\" viewBox=\"0 0 48 48\" aria-hidden=\"true\">\u003cpath d=\"M24 5c10 11 14 17 14 25a14 14 0 0 1-28 0c0-6 3-9 6-13 1 4 3 6 5 6 2-5 1-11 3-18Z\"/>\u003c/svg>"
+  },
+  {
+   "id": "power",
+   "name": "Power play",
+   "hue": 322,
+   "sub": "Real surrender, big theater, all love",
+   "intro": "Sometimes the control is real: one of you truly hands over the wheel, and the other truly takes it. And sometimes it's a show, like WWE. Big entrance, big voice, big reactions, and two people who adore each other making it look dangerous. Both are hot. Don't be afraid to be dramatic. It's all in love.",
+   "reminders": [
+    "Real or theater? Decide together first",
+    "Pick who leads and for how long",
+    "Be dramatic. Go bigger than feels normal",
+    "Short orders, slow voice, then watch",
+    "Your stop word ends it, instantly",
+    "Two fingers of slack, scissors close, nothing at the neck",
+    "Always finish with aftercare"
+   ],
+   "turnItUp": [
+    "Pick your entrance music",
+    "Give yourself a ridiculous title and own it",
+    "Cape, robe, heels, belt. Dress like the main event",
+    "Talk trash, then kiss it better",
+    "Sell every reaction like the back row can see you",
+    "Hold up an imaginary championship belt when you win"
+   ],
+   "tonight": "Each of you gets an entrance: one song, one outfit, one line. Best entrance runs the next thirty minutes. Loser is about to have a wonderful night.",
+   "chapters": [
+    {
+     "name": "Real or theater",
+     "note": "Two kinds of power. Both run on trust.",
+     "cards": [
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "name": "Put on a show",
+     "note": "It's a performance for your lover. Go big.",
+     "cards": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "name": "Who leads",
+     "note": "Pick a boss for the night.",
+     "cards": [
+      0,
+      11,
+      9
+     ]
+    },
+    {
+     "name": "Give the orders",
+     "note": "Say less. Mean it more.",
+     "cards": [
+      1,
+      2,
+      10,
+      6,
+      7
+     ]
+    },
+    {
+     "name": "Hands on",
+     "note": "Slow, careful and completely in charge.",
+     "cards": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "name": "Aftercare",
+     "note": "The show ends. The love doesn't.",
+     "cards": [
+      8,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+     ],
+     "link": "after"
+    }
+   ],
+   "cards": [
+    {
+     "title": "Trade the usual roles",
+     "text": "Whoever normally starts things does nothing tonight but obey. You'll both learn something in the first five minutes."
+    },
+    {
+     "title": "Give orders you intend to check",
+     "text": "\"Take that off. Slower.\" Then watch it happen. The watching is what makes it an order and not a suggestion."
+    },
+    {
+     "title": "Make them ask",
+     "text": "\"What do you want?\" Wait. \"Say all of it.\" Don't touch them until the sentence is finished."
+    },
+    {
+     "title": "Hands off the furniture",
+     "text": "Tell them to hold the headboard and not let go. No rope, no knots. If they let go, you stop. That's stricter than any handcuffs."
+    },
+    {
+     "title": "Tie them, simply",
+     "text": "Soft cuffs or a scarf on the wrists, loose enough for two fingers. Scissors within reach. Never around the neck, and never leave the room."
+    },
+    {
+     "title": "Spanking, done well",
+     "text": "Warm up with your palm, light and slow, on the fullest part of the ass. Stay off the lower back. Rub after each one. Ask for a number from one to ten and stop at the one they like."
+    },
+    {
+     "title": "Permission to finish",
+     "text": "They have to ask first. You may say, \"Not yet.\" Say it once or twice. Then say yes, and mean it."
+    },
+    {
+     "title": "Praise",
+     "text": "\"Good.\" \"Just like that.\" \"Look how well you do that.\" Plenty of confident adults melt at this. Find out if you married one."
+    },
+    {
+     "title": "Bring them back",
+     "text": "Water, a blanket, your arms. \"You were wonderful.\" Drop the voice, use their real name and stay close. The tenderness afterward is what makes it feel safe to go there again."
+    },
+    {
+     "title": "One small task",
+     "text": "Text them an instruction at noon. \"Wear the black ones.\" \"Don't touch yourself until I'm home.\" They answer with two words: \"Yes, ma'am.\" You've been in charge all day without lifting a finger."
+    },
+    {
+     "title": "Keep perfectly still",
+     "text": "Tell them not to move, then do your very best to make them. Every twitch adds a minute. Be fair about the counting. Or don't."
+    },
+    {
+     "title": "Flip for it",
+     "text": "Heads, you lead. Tails, they do. No arguing with the coin. It's a lovely excuse for whichever of you is too shy to ask."
+    },
+    {
+     "title": "When it's real",
+     "text": "Some nights, giving up control is the point. One of you has been deciding things all day and wants to stop. Being told what to do, by someone who loves you and is paying full attention, can feel like the deepest breath you've taken all week."
+    },
+    {
+     "title": "What real control looks like",
+     "text": "It's calm. It's knowing what they like, watching their face and never needing to raise your voice. They handed you the wheel, so you're responsible for the ride. That's what makes it powerful, and it's why they trust you with it."
+    },
+    {
+     "title": "When it's a show",
+     "text": "Other nights it's pure theater, like WWE. You both know the script, nobody's really mad, and everybody came for the drama. You're performing for your lover, and your lover bought front row seats."
+    },
+    {
+     "title": "Say which one tonight is",
+     "text": "\"Do you want to be taken care of, or do you want a show?\" One question and you're both in the same movie. You can start with a show and slide into something real. Just check in with a look or a squeeze when it shifts."
+    },
+    {
+     "title": "Make an entrance",
+     "text": "Send them to wait in the bedroom. Put on your song. Take your time coming through that door, stop, look them up and down and say nothing for five full seconds. You've already won and you haven't touched them yet."
+    },
+    {
+     "title": "Cut a promo",
+     "text": "Wrestlers talk before they touch. So do you. \"I've waited all day for this. You have no idea what's coming.\" Point at them. Pause. Say it like you mean it, even if you're about to laugh."
+    },
+    {
+     "title": "Play the villain",
+     "text": "You're sweet all week. Tonight, be the bad guy. Smirk, circle them slowly, take the pillow off their side of the bed. They know exactly who you are underneath, and that's what makes it fun."
+    },
+    {
+     "title": "Sell it",
+     "text": "In wrestling, the one on the receiving end makes the move look amazing. So gasp. Arch. Grip the sheets. Fall back on the bed like you've been defeated. When you react big, your partner feels ten feet tall."
+    },
+    {
+     "title": "Pretend to put up a fight",
+     "text": "A playful struggle, a \"you'll never take me alive,\" a slow and obvious loss. Agree on it first and use a stop word that isn't \"no,\" so the drama can be loud and the real signal is still clear. Leave the actual body slams to the professionals."
+    },
+    {
+     "title": "Tag out",
+     "text": "Halfway through, slap their hand and trade places. The one who was giving orders is suddenly on their knees, looking very surprised. The crowd goes wild."
+    },
+    {
+     "title": "Too silly? Go bigger",
+     "text": "The awkward part is always the first minute, when you're only half doing it. Half a performance feels embarrassing. A full one feels fantastic. Commit, exaggerate, and if you both crack up, kiss and go right back in."
+    },
+    {
+     "title": "What she might love after",
+     "text": "Being held without having to ask. Hearing that she was beautiful and that you loved it. Her hair stroked, her back rubbed, a warm cloth, a glass of water, your shirt to sleep in. And you staying right there, phone out of reach."
+    },
+    {
+     "title": "What he might love after",
+     "text": "Men need this too, and many won't say so. His head on your chest, your nails on his back, a quiet \"you did so good.\" Some time to just lie there. A snack. Hearing that he made you feel safe, or wanted, or both."
+    },
+    {
+     "title": "The one in charge needs it too",
+     "text": "Being the boss takes a lot of attention, and playing mean can feel strange once it's over. Tell them, \"I loved that. I love you.\" Hold them back. Nobody should have to come down alone."
+    },
+    {
+     "title": "Three questions for next time",
+     "text": "Wait until you're both calm, maybe over breakfast. \"What was your favorite part? What would you skip? What do you want more of?\" Listen without defending yourself. Those three answers will make the next one twice as good."
+    },
+    {
+     "title": "Write it on their card",
+     "text": "The word that made them melt, the move that got the gasp, the aftercare they liked best. Put it on their card while it's fresh. Next time you'll look like a mind reader."
+    },
+    {
+     "title": "The next-day text",
+     "text": "\"Still thinking about last night. You were unreal.\" Some people feel a little tender or low a day later, and that's normal. A kind message lands softly, and it keeps the good part going."
+    },
+    {
+     "title": "If something felt off",
+     "text": "Say it kindly and soon: \"I loved most of that, and this one part didn't feel good.\" The right answer is, \"Thank you for telling me.\" No excuses, no sulking. That's how you both stay brave enough to keep playing."
+    }
+   ],
+   "icon": "\u003csvg class=\"ico\" viewBox=\"0 0 48 48\" aria-hidden=\"true\">\u003ccircle cx=\"15\" cy=\"17\" r=\"10\"/>\u003ccircle cx=\"15\" cy=\"17\" r=\"3\"/>\u003cpath d=\"m22 24 19 18M34 35l5-5M29 30l4-4\"/>\u003c/svg>"
+  },
+  {
+   "id": "scen",
+   "name": "Fun scenarios",
+   "hue": 284,
+   "sub": "Nine doors, nine opening lines",
+   "intro": "You know each other's real life far too well. Good. That makes it easy to be someone else for a night. Learn your first line and don't smile.",
+   "reminders": [
+    "Learn the first line, say it slowly",
+    "Commit for ten minutes minimum",
+    "One prop is enough",
+    "Stop word stays the same",
+    "Strangers welcome in the story, not as an audience",
+    "Tell each other the best moment after"
+   ],
+   "turnItUp": [
+    "Commit to the accent, however bad",
+    "Wear something they've never seen",
+    "Leave a room key and a time on the counter",
+    "Give your character a scandalous backstory",
+    "Stay in it all the way through dessert",
+    "Plan the sequel before you fall asleep"
+   ],
+   "tonight": "Text your spouse one of these opening lines, with no explanation, before six o'clock.",
+   "chapters": [
+    {
+     "name": "Strangers",
+     "cards": [
+      0,
+      1,
+      5,
+      9
+     ]
+    },
+    {
+     "name": "Watch me",
+     "cards": [
+      2,
+      4,
+      6
+     ]
+    },
+    {
+     "name": "Games and wishes",
+     "cards": [
+      7,
+      10,
+      3,
+      8
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "title": "The affair with your own spouse",
+     "text": "Book a room. Arrive separately. Different names. First line: \"I can't stay long. They think I'm working late.\""
+    },
+    {
+     "title": "The interview",
+     "text": "She's behind the desk and he badly wants the position. First line: \"Your references are excellent. I'd rather see for myself.\""
+    },
+    {
+     "title": "The private dancer",
+     "text": "One performs, one sits with hands under their thighs. First line: \"You know the rules. No touching until I say so.\""
+    },
+    {
+     "title": "The voice on the phone",
+     "text": "Separate rooms, lights out, call each other. Describe everything. First line: \"Tell me what you're wearing. Don't lie.\" Whoever breaks first walks down the hall."
+    },
+    {
+     "title": "The artist and the model",
+     "text": "One draws, the other holds still, naked. First line: \"Don't move, or I'll have to start over.\" The drawing may be terrible."
+    },
+    {
+     "title": "The hired help",
+     "text": "He was asked to clean the kitchen, wearing only the apron. First line: \"You missed a spot. Come here.\" The kitchen actually gets cleaned."
+    },
+    {
+     "title": "Caught",
+     "text": "One of you is \"alone\" in bed and the other walks in. First line: \"Don't stop on my account.\" Then sit down and watch."
+    },
+    {
+     "title": "The bet",
+     "text": "Cards, darts, a movie trivia night. The winner gets one hour of whatever they want. First line: \"Remember, you agreed to this.\""
+    },
+    {
+     "title": "Your actual fantasy",
+     "text": "Each of you writes down one you've never said aloud. Trade papers. First line: \"Tell me more about this one.\" Curiosity first, no wincing. Nobody has to act it out."
+    },
+    {
+     "title": "The interrogation",
+     "text": "You know they're hiding something, and you have all night. Give them a secret word to protect. First line: \"Let's start with where you were last night.\" Kisses are an approved method."
+    },
+    {
+     "title": "Three wishes",
+     "text": "One of you has been let out of the bottle. The other gets three wishes before midnight. First line: \"Choose carefully. I take things very literally.\" And you do."
+    }
+   ],
+   "icon": "\u003csvg class=\"ico\" viewBox=\"0 0 48 48\" aria-hidden=\"true\">\u003cpath d=\"M4 16c8-5 14-3 20 0 6-3 12-5 20 0 0 12-5 18-11 18-5 0-7-5-9-5s-4 5-9 5C9 34 4 28 4 16Z\"/>\u003cpath d=\"M11 21c3-2 6-1 8 2M37 21c-3-2-6-1-8 2\"/>\u003c/svg>"
+  },
+  {
+   "id": "new",
+   "name": "Toys",
+   "hue": 312,
+   "sub": "Extra hands, no batteries included",
+   "intro": "A toy doesn't replace anybody. It frees up your hands and gives you both something new to play with. Choose one together, put someone in charge of it and pay attention to what happens.",
+   "reminders": [
+    "Pick it out together",
+    "Silicone toys, water-based lube",
+    "Lowest setting first, over fabric",
+    "Wash before and after",
+    "Rings off by twenty minutes",
+    "Charge it before you need it"
+   ],
+   "turnItUp": [
+    "Unwrap it together like a birthday present",
+    "Lights off, toy on, find each other",
+    "Let the dice pick the setting",
+    "Try it over your clothes and see who laughs first",
+    "Take it on a hotel weekend",
+    "Give it a ridiculous name"
+   ],
+   "tonight": "One toy, one person in charge of it. The other one only gets to give directions.",
+   "chapters": [
+    {
+     "name": "Start here",
+     "cards": [
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Pick one",
+     "cards": [
+      1,
+      4,
+      2
+     ]
+    },
+    {
+     "name": "Trade places",
+     "cards": [
+      5
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "title": "Go shopping together",
+     "text": "Buy one toy as a pair. Look for body-safe silicone and pair it with water-based lube. Choosing it together is half the fun."
+    },
+    {
+     "title": "A ring for him",
+     "text": "A stretchy vibrating ring at the base helps him stay firm and gives her something to grind against. Twenty minutes at most, and off right away if it hurts or goes numb."
+    },
+    {
+     "title": "Hand over the remote",
+     "text": "A wearable vibrator for her, the control in his pocket, dinner at home. He gets to decide how the conversation goes."
+    },
+    {
+     "title": "Over the underwear first",
+     "text": "Vibrators can be a lot on bare skin. Start through fabric, on the lowest setting, and let them press closer when they want more. They always want more."
+    },
+    {
+     "title": "One for him",
+     "text": "A soft sleeve and plenty of water-based lube, in your hand, at your pace. He gets a completely new sensation and you get to watch his face. Turn it slowly on the way up."
+    },
+    {
+     "title": "Swap who drives",
+     "text": "Hand it over and give directions only: \"higher,\" \"slower,\" \"stay.\" Then trade. You'll each find out what the other has been doing with it all along."
+    }
+   ],
+   "icon": "\u003csvg class=\"ico\" viewBox=\"0 0 48 48\" aria-hidden=\"true\">\u003cpath d=\"M24 5c2 12 7 17 19 19-12 2-17 7-19 19-2-12-7-17-19-19C17 22 22 17 24 5Z\"/>\u003cpath d=\"M39 5v8M35 9h8\"/>\u003c/svg>"
+  },
+  {
+   "id": "after",
+   "name": "Aftercare",
+   "hue": 196,
+   "sub": "The part that makes the next time better",
+   "intro": "The best part of the night might be the ten minutes after it. This is where bodies come down, guards stay down, and two people remember who they were doing all of that with. Stay close. Be sweet. Then talk about how to make it even better next time.",
+   "reminders": [
+    "Stay put for five minutes",
+    "Say one specific thing you loved",
+    "Water, warm cloth, blanket, snack",
+    "Ask: held, talk, eat or sleep?",
+    "Whoever gave gets spoiled too",
+    "One more, one less, one new",
+    "Write the good stuff on their card"
+   ],
+   "turnItUp": [
+    "Shower together and wash each other's hair",
+    "Midnight grilled cheese in your underwear",
+    "Slow dance to nothing",
+    "Read them something in the dark",
+    "Fresh sheets, clean skin, zero clothes",
+    "Fall asleep still holding on"
+   ],
+   "tonight": "Put water, a towel and their favorite snack by the bed before anything starts. Say nothing about it. Let them discover it after.",
+   "icon": "\u003csvg class=\"ico\" viewBox=\"0 0 48 48\" aria-hidden=\"true\">\u003cpath d=\"M38 29A17 17 0 1 1 20 9a14 14 0 0 0 18 20Z\"/>\u003cpath d=\"M36 19s-6-4-6-7.5A3.2 3.2 0 0 1 36 10a3.2 3.2 0 0 1 6 1.5c0 3.5-6 7.5-6 7.5Z\"/>\u003c/svg>",
+   "chapters": [
+    {
+     "name": "Right after",
+     "note": "Nobody gets up yet.",
+     "cards": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Spoil each other",
+     "note": "What she might find nice, and what he might.",
+     "cards": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "name": "After what you did",
+     "note": "Different nights need different landings.",
+     "cards": [
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "name": "When it's tender",
+     "note": "Soft voices here.",
+     "cards": [
+      10,
+      11
+     ]
+    },
+    {
+     "name": "Even better next time",
+     "note": "Keep it light, keep it kind.",
+     "cards": [
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "title": "The first five minutes",
+     "text": "Don't move yet. Stay tangled up, breathe together and let your hearts slow down. No phones, no jumping up, no lights. These five minutes are when all that good feeling turns into closeness."
+    },
+    {
+     "title": "Say one true thing",
+     "text": "\"That thing you did with your hips.\" \"I love how you look at me.\" Something specific beats \"that was good\" every time. They'll replay it for days."
+    },
+    {
+     "title": "The comfort kit",
+     "text": "Keep it by the bed: water, a soft towel, wipes, a snack, a blanket. Getting it ready beforehand says, \"I was thinking about after, too.\""
+    },
+    {
+     "title": "Take care of the body",
+     "text": "Bring a warm cloth and offer to do it for them. A trip to the bathroom soon after may help her avoid a UTI. Then come straight back to bed. The cuddle isn't over."
+    },
+    {
+     "title": "Ways to spoil her",
+     "text": "Stroke her hair, rub her lower back, pull the covers over her shoulders. Tell her she's beautiful while she's a complete mess. Many women want to be held longer than you'd guess, so let her be the one to let go."
+    },
+    {
+     "title": "Ways to spoil him",
+     "text": "Scratch his back, lay his head on your chest, bring him something to eat. Tell him he made you feel amazing. If he gets quiet or sleepy, that's often just his body powering down, so curl up and go with him."
+    },
+    {
+     "title": "Ask, because guesses miss",
+     "text": "\"Do you want to be held, talk, eat or sleep?\" One might want to cuddle and the other might need cold air and a glass of water. Neither is wrong. Do one, then the other."
+    },
+    {
+     "title": "After the BJ or the HJ",
+     "text": "Whoever gave deserves some spoiling. Bring her a drink, rub her jaw, her hands, her neck. Kiss her, right then, like you mean it. Then ask, \"What can I do for you?\""
+    },
+    {
+     "title": "After a wild one",
+     "text": "Sore thighs, messy hair, sheets on the floor. Go extra gentle: a warm shower together, a slow back rub, a big glass of water. Laugh about the best part. Check in tomorrow and ask how they're feeling."
+    },
+    {
+     "title": "After a quickie",
+     "text": "You had seven minutes, not zero feelings. A long kiss, a hand on the face, \"I'm not done with you.\" Then finish the thought tonight."
+    },
+    {
+     "title": "If only one of you finished",
+     "text": "Easy fix: ask. \"Want my hand, my mouth, or just my arms?\" All three are good answers, and \"just hold me\" really can mean just that."
+    },
+    {
+     "title": "If tears show up",
+     "text": "Sometimes big feelings come out as crying, even after wonderful sex. Hold them and ask softly, \"Good tears or hard tears?\" Then listen. You don't have to fix anything."
+    },
+    {
+     "title": "The replay",
+     "text": "Lying there in the dark: \"My favorite part was...\" Take turns. It's flirting, it's feedback, and about a third of the time it starts round two."
+    },
+    {
+     "title": "One more, one less, one new",
+     "text": "For next time, each of you names one thing you want more of, one you could take or leave, and one you'd love to try. Keep it light. Three answers and your next night is half planned."
+    },
+    {
+     "title": "Save it while it's warm",
+     "text": "Open their card and write it down: the spot, the words, the snack they asked for. Tomorrow you'll forget the details. Your card won't."
+    },
+    {
+     "title": "The morning after",
+     "text": "Coffee made the way they like it, a kiss on the shoulder, a look across the kitchen that says you both remember. It takes ten seconds and it keeps the whole thing alive until next time."
+    }
+   ]
+  }
+ ],
+ "match": [
+  "The full BJ show, lights on",
+  "A full HJ show, both hands",
+  "Being counted down from thirty",
+  "Sitting on his face, all her weight",
+  "Doing both at the same time",
+  "A full-body oil slide",
+  "Hands-only finish",
+  "A blindfold",
+  "Being tied up",
+  "Tying them up",
+  "Spanking",
+  "Taking orders",
+  "Giving orders",
+  "Having to ask permission",
+  "Watching each other",
+  "Using the mirror",
+  "A toy together",
+  "A hotel as strangers",
+  "Dirty talk",
+  "A quickie somewhere new",
+  "Being woken up with a mouth",
+  "A night with no intercourse",
+  "A rose toy, together",
+  "Doggy, facing the mirror",
+  "Cowgirl, hat included",
+  "Reverse cowgirl in a chair",
+  "Twerking on him",
+  "Smothering, in short turns"
+ ],
+ "dice": [
+  [
+   "She leads",
+   "He leads",
+   "Whoever laughed last leads",
+   "Flip a coin for the lead"
+  ],
+  [
+   "the BJ",
+   "the glorious HJ",
+   "sitting on his face",
+   "an oil massage",
+   "going down on her",
+   "teasing, no finishing yet",
+   "hands only",
+   "dirty talk only",
+   "her choice",
+   "his choice"
+  ],
+  [
+   "in the bedroom, lights on",
+   "in the shower",
+   "on the couch",
+   "against a wall",
+   "in front of the mirror",
+   "by candlelight",
+   "in the kitchen"
+  ],
+  [
+   "with a countdown from thirty",
+   "for one song",
+   "for ten minutes",
+   "until somebody begs",
+   "with a blindfold",
+   "without a word spoken",
+   "at half speed",
+   "with far too much lube"
+  ]
+ ],
+ "suggestions": {
+  "her": [
+   [
+    "day",
+    "Bring her flowers"
+   ],
+   [
+    "day",
+    "She likes a morning text"
+   ],
+   [
+    "words",
+    "Loves hearing \"I love you\""
+   ],
+   [
+    "touch",
+    "She likes massage"
+   ],
+   [
+    "bed",
+    "Take your time getting there"
+   ]
+  ],
+  "him": [
+   [
+    "touch",
+    "He loves kissing"
+   ],
+   [
+    "words",
+    "Tell him he looks good"
+   ],
+   [
+    "day",
+    "Leave him a note"
+   ],
+   [
+    "bed",
+    "Extra enthusiasm during the BJ"
+   ],
+   [
+    "bed",
+    "Whipped cream and spit"
+   ]
+  ]
+ },
+ "moments": {
+  "hard": [
+   "Hard day",
+   [
+    "hard",
+    "words"
+   ],
+   "Listen first. Fix second, and only if asked."
+  ],
+  "date": [
+   "Date night",
+   [
+    "know",
+    "day",
+    "touch"
+   ],
+   "Use one thing from here without announcing it."
+  ],
+  "sorry": [
+   "I messed up",
+   [
+    "sorry",
+    "no",
+    "hard"
+   ],
+   "Say what you did. Say you're sorry. Leave out the \"but.\""
+  ]
+ },
+ "plays": [
+  {
+   "id": "bar",
+   "title": "Strangers at the hotel bar",
+   "sub": "You've never met. Keep it that way as long as you can.",
+   "setup": "Two drinks, low light, one empty seat between you. A real bar or your own kitchen counter both work. Pass the phone when it says so, and play each part out before you tap.",
+   "start": "a",
+   "steps": {
+    "a": {
+     "who": "her",
+     "text": "You're alone at the bar. He sits one seat away and pretends to read the menu. He's reading you.",
+     "choices": [
+      [
+       "Ask what he's drinking",
+       "b"
+      ],
+      [
+       "Ignore him, beautifully",
+       "c"
+      ],
+      [
+       "Slide him a note",
+       "d"
+      ]
+     ]
+    },
+    "b": {
+     "who": "him",
+     "text": "She's giving you one line before she goes back to her drink. Make it count.",
+     "choices": [
+      [
+       "Invent a dangerous job",
+       "e"
+      ],
+      [
+       "Tell her exactly why you looked twice",
+       "f"
+      ]
+     ]
+    },
+    "c": {
+     "who": "him",
+     "text": "She hasn't looked at you once, and she knows precisely what that's doing to you.",
+     "choices": [
+      [
+       "Send a drink over without a word",
+       "f"
+      ],
+      [
+       "Move one seat closer",
+       "e"
+      ]
+     ]
+    },
+    "d": {
+     "who": "him",
+     "text": "The note says, \"You have ten minutes.\" She isn't smiling. Much.",
+     "choices": [
+      [
+       "Write back, \"I only need five\"",
+       "e"
+      ],
+      [
+       "Pocket it and hold out your hand",
+       "g"
+      ]
+     ]
+    },
+    "e": {
+     "who": "her",
+     "text": "He's charming, and he's clearly making this up. You're enjoying it anyway.",
+     "choices": [
+      [
+       "Invent an even better story",
+       "g"
+      ],
+      [
+       "Say, \"Prove it\"",
+       "h"
+      ]
+     ]
+    },
+    "f": {
+     "who": "her",
+     "text": "That was smoother than you expected. Your knee is resting against his now, and nobody's moving it.",
+     "choices": [
+      [
+       "Leave it there and finish your drink slowly",
+       "g"
+      ],
+      [
+       "Say, \"Walk me to my room\"",
+       "i"
+      ]
+     ]
+    },
+    "g": {
+     "who": "him",
+     "text": "A slow song comes on. If there's no song, put one on. You still don't know her name.",
+     "choices": [
+      [
+       "Dance close, barely moving",
+       "i"
+      ],
+      [
+       "Whisper what you'd do if that door closed",
+       "h"
+      ]
+     ]
+    },
+    "h": {
+     "who": "him",
+     "text": "She wants proof. Lean in, stop an inch from her mouth, and wait.",
+     "choices": [
+      [
+       "Kiss her wrist, then her neck",
+       "i"
+      ],
+      [
+       "Pull back and smile",
+       "tease"
+      ]
+     ]
+    },
+    "i": {
+     "who": "her",
+     "text": "The hallway. One door. He's a stranger, and you've already decided.",
+     "choices": [
+      [
+       "Pull him in by the collar",
+       "ride"
+      ],
+      [
+       "Hand him the key and let him lead",
+       "slow"
+      ],
+      [
+       "Say, \"One more dance first\"",
+       "tease"
+      ]
+     ]
+    },
+    "ride": {
+     "end": "You lead",
+     "text": "He never does learn your real name. Push him onto the bed, climb on and take your time with this handsome stranger.",
+     "deck": [
+      "sex",
+      "Cowgirl"
+     ]
+    },
+    "slow": {
+     "end": "He leads",
+     "text": "The door closes behind you. No rushing. He undresses you like he may never see you again, and you let him.",
+     "deck": [
+      "sex",
+      "Missionary"
+     ]
+    },
+    "tease": {
+     "end": "The slow burn",
+     "text": "Not yet. Keep dancing, keep talking, keep your hands almost polite. Whoever kisses first loses, and losing is wonderful.",
+     "deck": [
+      "fore",
+      "Games"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dancer",
+   "title": "The private dancer",
+   "sub": "One performs. One has to sit on their hands.",
+   "setup": "One sturdy chair in the middle of the room, three songs ready, lights low. She's the dancer, he's the only guest. House rule: he doesn't touch until she says so.",
+   "start": "a",
+   "steps": {
+    "a": {
+     "who": "her",
+     "text": "He's in the chair, hands under his thighs, trying to look relaxed. It isn't working. How do you come in?",
+     "choices": [
+      [
+       "Slowly, straight at him",
+       "b"
+      ],
+      [
+       "From behind, one hand on his shoulder",
+       "c"
+      ]
+     ]
+    },
+    "b": {
+     "who": "her",
+     "text": "You stop just out of reach. The music has another minute in it and he hasn't blinked.",
+     "choices": [
+      [
+       "Turn around and give him the view",
+       "d"
+      ],
+      [
+       "Take off one thing and drop it in his lap",
+       "e"
+      ]
+     ]
+    },
+    "c": {
+     "who": "him",
+     "text": "You can feel her breath on your neck but you can't see her. You're allowed one sentence.",
+     "choices": [
+      [
+       "Tell her how good she looks",
+       "d"
+      ],
+      [
+       "Ask what the rules are tonight",
+       "e"
+      ]
+     ]
+    },
+    "d": {
+     "who": "her",
+     "text": "Hips slow, looking back over your shoulder. He's gripping the chair now. Song two is starting.",
+     "choices": [
+      [
+       "Make it bounce",
+       "f"
+      ],
+      [
+       "Sit in his lap, facing away",
+       "g"
+      ]
+     ]
+    },
+    "e": {
+     "who": "her",
+     "text": "He's being very good. Good guests get something extra.",
+     "choices": [
+      [
+       "A lap dance, no hands",
+       "g"
+      ],
+      [
+       "Let him choose the next song",
+       "f"
+      ]
+     ]
+    },
+    "f": {
+     "who": "him",
+     "text": "She's having the time of her life, and so are you. She asks, \"What would you like to see?\"",
+     "choices": [
+      [
+       "\"That again. Slower.\"",
+       "g"
+      ],
+      [
+       "\"Come closer.\"",
+       "h"
+      ]
+     ]
+    },
+    "g": {
+     "who": "her",
+     "text": "You're moving in his lap and he's stopped pretending he's fine. Last song. The rule is yours to keep or break.",
+     "choices": [
+      [
+       "Put his hands on your hips",
+       "ride"
+      ],
+      [
+       "Kneel between his knees",
+       "kneel"
+      ],
+      [
+       "Finish the song and walk away smiling",
+       "chase"
+      ]
+     ]
+    },
+    "h": {
+     "who": "her",
+     "text": "You're close enough to kiss, and you don't. Yet.",
+     "choices": [
+      [
+       "Break the rule yourself",
+       "ride"
+      ],
+      [
+       "Tell him to lie down",
+       "seat"
+      ]
+     ]
+    },
+    "ride": {
+     "end": "The chair stays",
+     "text": "The rules are over. Turn around, settle in and use that chair for everything it's worth.",
+     "deck": [
+      "sex",
+      "Reverse cowgirl"
+     ]
+    },
+    "kneel": {
+     "end": "Encore",
+     "text": "He thought the show was over. You look up at him and he forgets every word he knows.",
+     "deck": [
+      "bj",
+      "Set the scene"
+     ]
+    },
+    "seat": {
+     "end": "Best seat in the house",
+     "text": "He lies back. You turn around, look down the length of him and give your favorite guest the closest view there is.",
+     "deck": [
+      "face",
+      "Take your seat"
+     ]
+    },
+    "chase": {
+     "end": "He follows you",
+     "text": "You leave the room without looking back. Count to five. Those are his footsteps.",
+     "deck": [
+      "fore",
+      "Break the pattern"
+     ]
+    }
+   }
+  },
+  {
+   "id": "secret",
+   "title": "The interrogation",
+   "sub": "He's hiding a secret word. You have all night.",
+   "setup": "He picks a secret word and writes it down where she can't see. She's the agent. Kisses, patience and a good poker face are all allowed. Your real stop word still ends everything, any time.",
+   "start": "a",
+   "steps": {
+    "a": {
+     "who": "her",
+     "text": "He's in the chair under the lamp, looking far too pleased with himself. How do you open?",
+     "choices": [
+      [
+       "Circle him slowly and say nothing",
+       "b"
+      ],
+      [
+       "\"Let's start with where you were last night.\"",
+       "c"
+      ]
+     ]
+    },
+    "b": {
+     "who": "him",
+     "text": "The silence is unbearable and she's only on her second lap. You could crack a joke.",
+     "choices": [
+      [
+       "Crack the joke",
+       "d"
+      ],
+      [
+       "Hold her stare",
+       "e"
+      ]
+     ]
+    },
+    "c": {
+     "who": "him",
+     "text": "Your alibi needs work, and she's writing something down.",
+     "choices": [
+      [
+       "Blame a mysterious woman in red",
+       "d"
+      ],
+      [
+       "Offer her a deal",
+       "e"
+      ]
+     ]
+    },
+    "d": {
+     "who": "her",
+     "text": "Funny. He thinks he's funny. You have methods for that.",
+     "choices": [
+      [
+       "Tickle the truth out of him",
+       "f"
+      ],
+      [
+       "Sit on his lap and ask again, sweetly",
+       "g"
+      ]
+     ]
+    },
+    "e": {
+     "who": "her",
+     "text": "A tough one. You loosen one button of your own and watch his eyes give him away.",
+     "choices": [
+      [
+       "Loosen another one",
+       "g"
+      ],
+      [
+       "Blindfold him, if he's up for it",
+       "h"
+      ]
+     ]
+    },
+    "f": {
+     "who": "him",
+     "text": "You're laughing too hard to protect anything. She's asking for the first letter.",
+     "choices": [
+      [
+       "Give her the first letter",
+       "g"
+      ],
+      [
+       "Give her a wrong one",
+       "h"
+      ]
+     ]
+    },
+    "g": {
+     "who": "her",
+     "text": "Kiss his neck. Ask. Kiss his jaw. Ask. He's running out of reasons to keep this secret.",
+     "choices": [
+      [
+       "Offer him a trade: the word for a favor",
+       "deal"
+      ],
+      [
+       "Move the questioning to the bed",
+       "h"
+      ]
+     ]
+    },
+    "h": {
+     "who": "him",
+     "text": "You can't remember why this word mattered so much. She's very good at her job.",
+     "choices": [
+      [
+       "Confess everything",
+       "confess"
+      ],
+      [
+       "Turn the tables: \"My turn to ask\"",
+       "flip"
+      ]
+     ]
+    },
+    "confess": {
+     "end": "Full confession",
+     "text": "He says the word. You already knew. Now decide what a cooperative witness deserves, and take your time deciding.",
+     "deck": [
+      "bj",
+      "Tease and take control"
+     ]
+    },
+    "deal": {
+     "end": "A deal is a deal",
+     "text": "He gives you the word, you owe him one favor, and he's had it picked out since the second lap.",
+     "deck": [
+      "power",
+      "Give the orders"
+     ]
+    },
+    "flip": {
+     "end": "The agent gets caught",
+     "text": "Swap seats. Now she's the one with a secret, and he has some very good questions and nowhere else to be.",
+     "deck": [
+      "her",
+      "Tease her"
+     ]
+    }
+   }
+  }
+ ]
+}</script>
+<script>
+{
+const C=JSON.parse(document.getElementById('content').textContent),S=C.guides.map(g=>({...g,sheet:g.reminders,cards:g.cards.map(c=>[c.title,c.text])})),by=f=>Object.fromEntries(C.guides.map(g=>[g.id,f(g)])),CH=by(g=>g.chapters.map(c=>[c.name,c.cards,c.note||'',c.link||''])),HOT=by(g=>g.turnItUp),HUE=by(g=>g.hue),ICON=by(g=>g.icon),WISH=C.match,ROLL=C.dice,EASY=C.suggestions,MOM=C.moments,PLAY=C.plays||[];
+const mins=l=>{const m=Math.round(l.reduce((n,c)=>n+(c[0]+' '+c[1]).split(' ').length,0)/190);return m>1?`About ${m} minutes`:'About a minute'};
+const PRO={her:{o:'her',s:'she',p:'her',n:'Her'},him:{o:'him',s:'he',p:'his',n:'His'}};
+const CATS=[['day','Everyday love',0],['words','Words that land',0],['touch','Touch and affection',0],['hard','On a hard day',0],['sorry','After a fight',0],['know','Good to know',0],['bed','In bed',1],['no','Please don\'t',1]];
+const QS=p=>[
+['day','Coffee or tea order',`What's ${p.p} coffee or tea order?`],
+['touch',`Where ${p.s} loves to be kissed`,`Where does ${p.s} love to be kissed?`],
+['hard','Talk or space',`On a hard day, does ${p.s} want to talk, be held or be left alone?`],
+['words','A compliment that really lands',`Which compliment does ${p.s} actually believe?`],
+['day','Small thing that makes the day better',`What small thing makes ${p.p} whole day better?`],
+['know',p.s==='she'?'Favorite flowers':'Favorite snack',p.s==='she'?'What are her favorite flowers?':'What snack is he always happy to see?'],
+['sorry','A good apology',`What does a real apology look like to ${p.o}?`],
+['words','Needs to hear this often',`What does ${p.s} need to hear from you often?`],
+['touch','Best kind of hug',`What's ${p.p} best kind of hug?`],
+['hard','The food that fixes it',`Which food fixes a bad day for ${p.o}?`],
+['know','Gift hint I overheard',`What has ${p.s} hinted at wanting?`],
+['know','Sizes',`What are ${p.p} sizes? Shirt, shoe, ring.`],
+['know','Date that matters',`Which date matters to ${p.o} that you might forget?`],
+['bed',`What gets ${p.o} going`,`What gets ${p.o} going, before anyone's undressed?`],
+['bed','What works every time',`What works on ${p.o} every single time?`],
+['bed',p.s==='she'?'Pressure and speed':'How much weight he likes',p.s==='she'?'What pressure and speed does she like?':'When you sit on his face, how much weight does he want?'],
+['bed','Wants more of',`What does ${p.s} want more of?`],
+['bed',`Best way to finish ${p.o}`,`What's the best way to finish ${p.o}?`],
+['no','Turn-off',`What kills the mood for ${p.o}?`],
+['no','Off the table',`What's off the table for ${p.o}?`]];
+const K=C.storageKey,$=i=>document.getElementById(i),A=$('app');
+const fresh=()=>({v:2,notes:{},names:{},saved:[],match:[],pass:'',me:'',got:null,guess:[],ans:{},hot:{},bk:0});
+let D=fresh(),view='home',draft={},side=0,sel=null,qi=0,qk='',mom='',hotEd='',hotAsk=0,tip='',draw=null,mode='tip',roll=null,M=null,ed=null,last=null,ask='',msg='',kept=true;
+try{const o=JSON.parse(localStorage.getItem(K)||'null');if(o){D={...D,...o};
+if(!o.v){/* first layout: move old lists and re-homed cards */
+const to={'new-3':'sex-14','new-4':'sex-15','new-7':'sex-16','new-5':'fore-12','new-6':'fore-13','new-10':'fore-14','new-9':'massage-12','new-11':'massage-13','new-8':''},w=x=>({t:x,s:0});
+D.v=2;D.saved=D.saved.map(x=>x in to?to[x]:x).filter(Boolean);
+for(const[k,v]of Object.entries(o.lists||{})){const n=k==='forher'?'her.day':k==='forhim'?'him.day':'worked';D.notes[n]=[...(D.notes[n]||[]),...v.map(w)]}delete D.lists}}}catch{}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(D));kept=true}catch{kept=false}};
+save();
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const N=k=>D.notes[k]||(D.notes[k]=[]);
+const who=w=>D.names[w]?esc(D.names[w]):PRO[w].o;
+const poss=w=>D.names[w]?esc(D.names[w])+"'s":PRO[w].n;
+const get=k=>{const[a,b]=k.split('-');return S.find(x=>x.id===a).cards[b]};
+const has=(w,t)=>N(w+'.bed').some(x=>x.t===t);
+const count=w=>CATS.reduce((n,[c])=>n+N(w+'.'+c).length,0);
+const acts=k=>{const c=get(k),sv=D.saved.includes(k);return `<div class="row"><button data-a="save" data-v="${k}" aria-pressed="${sv}">${sv?'Saved to try':'Save to try'}</button>${(D.me==='him'?['him','her']:['her','him']).map(w=>`<button data-a="pin" data-k="${w}" data-v="${k}" aria-pressed="${has(w,c[0])}">${mineIs(w)?(has(w,c[0])?'On my card':'I want this'):theirs(w)?(has(w,c[0])?`Noted about ${who(w)}`:`${cap(PRO[w].s)}'d love this`):`${has(w,c[0])?'On':'Add to'} ${poss(w).replace(/^H/,'h')} card`}</button>`).join('')}</div>`};
+const card=(k,on)=>{const c=get(k);return `<article class="tip${on?' on':''}"><button class="ttl" data-a="tip" data-v="${k}" aria-expanded="${!!on}"><b>${c[0]}</b></button>${on?`<p>${c[1]}</p>${acts(k)}`:''}</article>`};
+const status=()=>`${msg||!kept?`<p class="soft" role="status">${msg||'This browser isn\'t saving notes, so copy your sheets before you leave.'}</p>`:''}${last?'<button data-a="undo">Undo remove</button>':''}`;
+const notes=(k,ideas=[],star)=>{const n=N(k),e=ed?.k===k,left=ideas.filter(i=>i.endsWith(':')?!n.some(x=>x.t.startsWith(i)):!n.some(x=>x.t===i));
+return `${n.length?`<ul class="notes">${n.map((x,i)=>`<li>${star?`<button class="star" data-a="star" data-k="${k}" data-v="${i}" aria-pressed="${!!x.s}" aria-label="Keep on the short list"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 20S4 15 4 9.2A4.2 4.2 0 0 1 12 7a4.2 4.2 0 0 1 8 2.2C20 15 12 20 12 20Z"/></svg></button>`:''}<span>${esc(x.t)}</span><button data-a="edit" data-k="${k}" data-v="${i}">Edit</button><button data-a="del" data-k="${k}" data-v="${i}" aria-label="Remove ${esc(x.t)}">Remove</button></li>`).join('')}</ul>`:''}
+${left.length?`<div class="chips">${left.map(i=>`<button data-a="idea" data-k="${k}" data-v="${esc(i)}">${esc(i.replace(/:$/,'...'))}</button>`).join('')}</div>`:''}
+<textarea id="t-${k}" data-draft="${k}" rows="2" aria-label="Write a note" placeholder="What was it?">${esc(draft[k]||'')}</textarea>
+<div class="row"><button class="go" data-a="add" data-v="${k}">${e?'Save change':'Add'}</button>${e?'<button data-a="uned">Cancel</button>':''}</div>${status()}`};
+const heart='<svg class="hrt" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21S3 15 3 9a4.6 4.6 0 0 1 9-1.5A4.6 4.6 0 0 1 21 9c0 6-9 12-9 12Z"/></svg>';
+const split=t=>{const m=/^([^:\n]{3,45}):\s+([\s\S]+)$/.exec(t);return m?[m[1],m[2]]:['',t]};
+const face=w=>D.photos?.[w]?`<img class="pic" alt="" src="${esc(D.photos[w])}">`:`<span class="pic mono" aria-hidden="true">${esc((D.names[w]||(w==='her'?'Q':'K'))[0].toUpperCase())}</span>`;
+const corner=(w,c)=>`<i class="cor ${c}" aria-hidden="true">${w==='her'?'Q':'K'}${heart}</i>`;
+const total=w=>count(w)+got(w).filter(x=>!N(w+'.'+x.c).some(n=>n.t===x.t)).length;
+const mini=w=>`<button class="mini ${w}" data-a="go" data-v="my${w}">${corner(w,'tl')}${face(w)}<b>${D.names[w]?esc(D.names[w]):w==='her'?'Her':'Him'}</b><small>${total(w)?`${total(w)} ${total(w)===1?'note':'notes'}`:mineIs(w)?'Write yours':theirs(w)?'Waiting for a code':'Start the card'}</small>${corner(w,'br')}</button>`;
+const YQ=w=>['What\'s your coffee or tea order?','Where do you love to be kissed?','On a hard day, do you want to talk, be held or be left alone?','Which compliment actually lands for you?','What small thing makes your whole day better?',w==='her'?'What are your favorite flowers?':'What snack are you always happy to see?','What does a real apology look like to you?','What do you need to hear more often?','What\'s your best kind of hug?','Which food fixes a bad day?','What would you love to be given?','What are your sizes? Shirt, shoe, ring.','Which date matters to you that could get forgotten?','What gets you going, before anyone\'s undressed?','What works on you every single time?',w==='her'?'What pressure and speed do you like?':'When she sits on your face, how much weight do you want?','What do you want more of?','What\'s the best way to finish you?','What kills the mood for you?','What\'s off the table for you?'];
+const other=w=>w==='her'?'him':'her',solo=()=>D.me==='her'||D.me==='him',mineIs=w=>solo()&&D.me===w,theirs=w=>solo()&&D.me!==w;
+const SAYS={yes:'says yes',no:'says not quite',more:'says more of this'};
+const cap=s=>s[0].toUpperCase()+s.slice(1);
+const got=w=>theirs(w)&&D.got?D.got.card:[];
+const setup=()=>`<section class="box"><h2>Whose phone is this?</h2><p class="soft">On your own phone, you write your card and your spouse writes theirs. Then you swap.</p><div class="row">${[['her','Hers'],['him','His'],['both','We share one']].map(([k,t])=>`<button data-a="me" data-v="${k}" aria-pressed="${D.me===k}">${t}</button>`).join('')}</div></section>`;
+const note=(k,i)=>{const x=N(k)[i],[l,a]=split(x.t),on=sel?.k===k&&sel.i===i,w=k.split('.')[0];
+if(on&&ed)return `<li class="wide"><textarea id="t-edit" data-draft="edit" rows="2" aria-label="Edit note">${esc(draft.edit||'')}</textarea><div class="row tools"><button data-a="nsave">Save</button><button data-a="nstop">Cancel</button></div></li>`;
+return `<li class="${x.s||on||x.r||a.length>34?'wide ':''}${x.s?'fav':''}"><button class="nt" data-a="note" data-k="${k}" data-v="${i}" aria-expanded="${!!on}">${l?`<small>${esc(l)}</small>`:''}<span>${x.s?heart:''}${esc(a)}</span>${x.r&&theirs(w)?`<small class="says">${cap(PRO[w].s)} ${SAYS[x.r]}</small>`:''}</button>${on?`<div class="row tools"><button data-a="star" data-k="${k}" data-v="${i}">${x.s?'Unheart':'Heart'}</button><button data-a="nedit">Edit</button><button data-a="del" data-k="${k}" data-v="${i}">Remove</button></div>`:''}</li>`};
+const said=(x,seen)=>{const[l,a]=split(x.t);return `<li class="${x.s||a.length>34?'wide ':''}${x.s?'fav':''}"><div class="nt">${l?`<small>${esc(l)}</small>`:''}<span>${x.s?heart:''}${esc(a)}</span>${seen?'<small class="says">You noticed this one</small>':''}</div></li>`};
+const person=w=>()=>{const p=PRO[w],me=mineIs(w),th=theirs(w),asks=(D.asks||={})[w]||(D.asks[w]=[]);
+const cats=CATS.filter(c=>c[2]===side),inSide=c=>cats.some(m=>m[0]===c);
+const all=cats.flatMap(([c])=>N(w+'.'+c).map((x,i)=>[w+'.'+c,i,x.s])).sort((a,b)=>b[2]-a[2]);
+const words=got(w).filter(x=>inSide(x.c)).sort((a,b)=>b.s-a.s),yq=YQ(w);
+const pool=QS(p).map((q,i)=>me?[q[0],q[1],yq[i]]:q).filter(q=>inSide(q[0])&&![...N(w+'.'+q[0]),...got(w)].some(x=>x.t.startsWith(q[1]+':')));
+const free=pool.filter(q=>me||!asks.includes(q[1])),q=pool.find(q=>q[1]===qk)||free[qi%(free.length||1)],waiting=me?[]:pool.filter(x=>asks.includes(x[1]));
+const easy=EASY[w].filter(([c,t])=>inSide(c)&&!N(w+'.'+c).some(x=>x.t===t));
+const m=MOM[mom],found=m?m[1].flatMap(c=>[...got(w).filter(x=>x.c===c),...N(w+'.'+c)].map(x=>x.t)):[];
+const mine2=all.filter(([k,i])=>!words.some(x=>x.t===N(k)[i].t));
+const list=mine2.length?`<ul class="ans">${mine2.map(([k,i])=>note(k,i)).join('')}</ul>`:'';
+const gs=me?D.guess:[],mineG=gs.filter(x=>inSide(x.c)),rest=gs.length-mineG.length,o=PRO[other(w)];
+return `${D.me?'':setup()}<section class="pcard ${side?'back':'front'}">${corner(w,'tl')}${face(w)}<h1><small>${side?'In bed with':'How to love'}</small><span id="who">${me&&!D.names[w]?'me':who(w)}</span></h1>
+${th?(words.length?`<ul class="ans">${words.map(x=>said(x,N(w+'.'+x.c).some(n=>n.t===x.t))).join('')}</ul>`:`<p class="blank">${D.got?`${cap(p.s)} hasn't shared anything on this side yet.`:`When ${p.s} sends you ${p.p} card, ${p.p} own words show up here.`}</p>`)+(list?`<h2 class="mid">What I've noticed</h2>${list}`:''):list||`<p class="blank">${me?(side?'This side is yours to fill. Nothing leaves this phone unless you send it.':'What\'s one thing you wish everyone who loved you knew?'):side?'Nothing on this side yet. Answer one below, or add a tip from any guide.':`What's one thing you already know about ${p.o}?`}</p>`}
+${last?'<button class="flip" data-a="undo">Undo remove</button>':''}${words.length||all.length?sayBtn('card:'+w,true):''}<button class="flip" data-a="side">${side?'Flip to everyday':'Flip to bedroom'}</button>${corner(w,'br')}</section>
+${!kept?'<p class="soft" role="status">This browser isn\'t saving, so copy the card before you leave.</p>':''}
+${me?`<button class="go" data-a="go" data-v="send">Send my card to ${who(other(w))}</button>`:th?`<div class="row"><button class="go" data-a="go" data-v="open">Open ${p.p} code</button><button data-a="go" data-v="send">Send my side</button></div>`:''}
+${mineG.length?`<section><h2>What ${o.s}'s noticed about you</h2>${mineG.map(x=>{const[l,a]=split(x.t);return `<div class="box guess"><p class="big">${l?`<small>${esc(l)}</small>`:''}${esc(a)}</p><div class="row">${[['yes','Yes, that\'s me'],['more','More of this'],['no','Not quite']].map(([v,t])=>`<button data-a="reply" data-k="${esc(x.id)}" data-v="${v}" aria-pressed="${D.ans[x.id]===v}">${t}</button>`).join('')}</div></div>`}).join('')}<p class="soft">Yes and "more" go on your card. ${cap(o.s)} sees your answers the next time you send it.</p></section>`:''}
+${rest?`<p class="soft">There's more on the ${side?'everyday':'bedroom'} side.</p>`:''}
+${q?`<section class="box ask"><p class="big">${q[2]}</p><textarea id="t-q" data-draft="q" rows="1" aria-label="Your answer" placeholder="Your answer">${esc(draft.q||'')}</textarea><div class="row"><button class="go" data-a="qsave" data-k="${w}.${q[0]}" data-v="${esc(q[1])}">${me?'Put it on my card':th?'Add what I\'ve noticed':'Put it on the card'}</button>${me?'':`<button data-a="qask" data-k="${w}" data-v="${esc(q[1])}">I'll ask ${p.o}</button>`}<button data-a="qskip">Skip</button></div></section>`:''}
+${waiting.length?`<section><h2>Ask ${who(w)}</h2><div class="chips">${waiting.map(x=>`<button data-a="qpick" data-v="${esc(x[1])}">${esc(x[1])}</button>`).join('')}</div></section>`:''}
+${side||me?'':`<section><h2>Right now</h2><div class="row moms">${Object.entries(MOM).map(([k,x])=>`<button data-a="mom" data-v="${k}" aria-pressed="${mom===k}">${x[0]}</button>`).join('')}</div>${m?`<div class="box"><p class="big">${m[2]}</p>${found.length?`<ul class="found">${found.map(t=>{const[l,a]=split(t);return `<li>${l?`<small>${esc(l)}</small>`:''}${esc(a)}</li>`}).join('')}</ul>`:`<p class="soft">Nothing saved for this yet. Next time ${p.s} tells you what helps, put it here.</p>`}</div>`:''}</section>`}
+<section class="box"><h2>${me?'Anything else about you':'Add your own'}</h2><textarea id="t-own" data-draft="own" rows="2" aria-label="Your own note" placeholder="${me?(side?'Something I\'d love more of':'Something I wish you knew'):side?`Something ${p.s} loved last time`:w==='her'?'Loves when I warm the car up':'Loves when I save him the last slice'}">${esc(draft.own||'')}</textarea><button class="go" data-a="own" data-v="${w}">Add to ${side?'bedroom':'everyday'}</button>${easy.length?`<div class="chips">${easy.map(([c,t])=>`<button data-a="easy" data-k="${w}.${c}" data-v="${esc(t)}">${esc(t)}</button>`).join('')}</div>`:''}</section>
+<section class="box"><h2>Name and photo</h2><input id="name-${w}" data-name="${w}" maxlength="24" autocomplete="off" aria-label="${me?'Your':p.n} name" placeholder="${me?'Your':p.n} name" value="${esc(D.names[w]||'')}"><div class="row"><label class="file">${D.photos?.[w]?'Change photo':'Add a photo'}<input id="photo-${w}" data-photo="${w}" type="file" accept="image/*"></label>${D.photos?.[w]?`<button data-a="unpic" data-v="${w}">Remove photo</button>`:''}<button data-a="copy" data-v="${w}">Copy as plain text</button></div>${msg?`<p class="soft" role="status">${msg}</p>`:'<p class="soft">Photos never leave this phone, even when you send a code.</p>'}</section>
+`};
+/* swap codes: PBKDF2 + AES-GCM, all on the phone */
+const TAG='CANDLE1.',u8=s=>new TextEncoder().encode(s),b64=b=>{let s='';for(const x of b)s+=String.fromCharCode(x);return btoa(s).replace(/=+$/,'')};
+const keyOf=async(pw,salt)=>crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:600000,hash:'SHA-256'},await crypto.subtle.importKey('raw',u8(pw.normalize('NFKC').trim().toLowerCase()),'PBKDF2',false,['deriveKey']),{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+const seal=async(o,pw)=>{const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12)),c=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv},await keyOf(pw,salt),u8(JSON.stringify(o)))),r=new Uint8Array(28+c.length);r.set(salt);r.set(iv,16);r.set(c,28);return TAG+b64(r)+'.END'};
+const unseal=async(t,pw)=>{const m=/CANDLE1\.([A-Za-z0-9+/]+)\.END/.exec(t.replace(/\s+/g,''));if(!m)throw Error('part');let b;try{b=Uint8Array.from(atob(m[1]),c=>c.charCodeAt(0))}catch{throw Error('part')}
+let p;try{p=await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(16,28)},await keyOf(pw,b.slice(0,16)),b.slice(28))}catch{throw Error('pw')}return JSON.parse(new TextDecoder().decode(p))};
+const rid=()=>b64(crypto.getRandomValues(new Uint8Array(9)));
+const lines=w=>CATS.flatMap(([c,t])=>N(w+'.'+c).map((x,i)=>({k:w+'.'+c,c,t,i,x})));
+const clean=(l,ids)=>(Array.isArray(l)?l:[]).slice(0,400).filter(x=>x&&typeof x.t==='string'&&CATS.some(c=>c[0]===x.c)&&(!ids||typeof x.id==='string')).map(x=>({c:x.c,t:x.t.slice(0,600),s:x.s?1:0,...(ids?{id:x.id.slice(0,40)}:{})}));
+const ticks=(l)=>l.map(({k,i,x,t},n)=>`${!n||l[n-1].t!==t?`<h3>${t}</h3>`:''}<label class="tick"><input type="checkbox" data-share="${k}" data-i="${i}" ${x.sh?'checked':''}><span>${esc(x.t)}</span></label>`).join('');
+let code='',busy='';
+const back=v=>`<div><button data-a="go" data-v="${v}">Back</button></div>`;
+const sendView=()=>{const m=D.me,o=other(m),a=lines(m),b=lines(o),r=D.guess.filter(x=>D.ans[x.id]).length;return `<section>${back('my'+m)}<h1>Send to ${who(o)}</h1><p>Tick what you're ready to share. Anything unticked stays on this phone.</p></section>
+<section class="box"><h2>My card</h2>${a.length?ticks(a):'<p class="soft">Your card is empty. Answer a question or two first.</p>'}</section>
+${b.length?`<section class="box"><h2>What I've noticed about ${who(o)}</h2><p class="soft">${cap(PRO[o].s)} gets to say yes, more of this or not quite.</p>${ticks(b)}</section>`:''}
+${a.length+b.length>3?'<button data-a="tickall">Tick everything</button>':''}
+<section class="box"><h2>Lock it</h2><p class="soft">Agree on a password in person: three or four random words. Don't text it with the code. Capitals don't matter.</p>${r?`<p class="soft">Your ${r===1?'answer':`${r} answers`} to what ${PRO[o].s} noticed will go too.</p>`:''}<input id="swap-pass" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Password you share" placeholder="Password you both know"><button class="go" data-a="seal">Make my code</button><p class="soft" role="status" id="swapmsg">${busy}</p></section>
+${code?`<section class="box" id="codebox"><h2>Your code is ready</h2><p class="soft">Copy it and text it to ${who(o)}. When your card changes, send a new one and it replaces the old.</p><textarea id="t-code" rows="4" readonly aria-label="Your code">${esc(code)}</textarea><button class="go" data-a="copycode">Copy the message</button></section>`:''}`};
+const openView=()=>{const o=other(D.me);return `<section>${back('my'+o)}<h1>Open ${who(o)==='her'||who(o)==='him'?PRO[o].p:poss(o)} code</h1><p>Paste the whole message ${PRO[o].s} sent you, then type the password you agreed on.</p></section>
+<section class="box"><textarea id="t-paste" data-draft="paste" rows="5" aria-label="Code" placeholder="Paste it here">${esc(draft.paste||'')}</textarea><input id="swap-pass" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Password you share" placeholder="Password you both know"><button class="go" data-a="unseal">Open the card</button><p class="soft" role="status" id="swapmsg"></p></section>`};
+let sq='';
+/* a guide can be parked: saved tips and matches from it stay stored but hidden */
+const kept_=()=>D.saved.filter(k=>{const[a,b]=k.split('-');return S.find(x=>x.id===a)?.cards[b]}),both=()=>D.match.filter(m=>WISH.includes(m));
+const ALIAS={after:'cuddle cuddling afterwards care hold',count:'countdown count down edging timer thirty',hj:'handjob hand job hands stroke',bj:'blowjob blow job oral head suck',face:'facesitting smother oral queen',her:'oral eat eating cunnilingus',back:'anal butt',sex:'positions cowgirl missionary doggy',new:'toy toys vibrator rose',massage:'oil rub',fore:'foreplay kissing',power:'bondage dominant spank',scen:'roleplay role play'};
+const results=()=>{const w=sq.toLowerCase().match(/[a-z0-9']+/g);if(!w||sq.trim().length<2)return '';
+const hit=(h,x)=>(' '+h.toLowerCase().replace(/[^a-z0-9']+/g,' ')).includes(' '+x);
+const g=S.filter(s=>w.every(x=>hit(s.name+' '+(ALIAS[s.id]||''),x))),tips=[];
+for(const s of S)CH[s.id].forEach(([c,l])=>l.forEach(i=>{const[a,b]=s.cards[i];if(w.every(x=>hit(a+' '+b+' '+c,x)))tips.push([w.every(x=>hit(a,x))?0:w.every(x=>hit(a+' '+c,x))?1:2,s,i,a,c])}));
+tips.sort((a,b)=>a[0]-b[0]);
+return g.map(s=>`<button class="sec res" style="--h:${HUE[s.id]}" data-a="go" data-v="${s.id}"><b>${s.name}</b><span>Guide</span></button>`).join('')+tips.slice(0,12).map(([,s,i,a,c])=>`<button class="sec res" style="--h:${HUE[s.id]}" data-a="hitopen" data-k="${s.id}" data-v="${i}"><b>${a}</b><span>${s.name}, ${c}</span></button>`).join('')+(tips.length>12?`<p class="soft">${tips.length-12} more. Add a word to narrow it down.</p>`:'')||'<p class="soft">Nothing for that yet. Try one simple word, like "slow" or "mirror."</p>'};
+/* backup */
+let bcode='';
+const backupView=()=>`<section class="pt">${back('settings')}<h1>Backup</h1><p>Turns everything you've written into one locked message. Keep it in your notes app, or text it to yourself.</p></section>
+<section class="box"><h2>Save a backup</h2><p class="soft">Covers your cards, saved tips, matches and your own Turn it up lines. Photos aren't included. If you forget the password, nobody can open it, including us.</p><input id="bk-pass" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Backup password" placeholder="Pick a password, 8 characters or more"><button class="go" data-a="bmake">Make my backup</button><p class="soft" role="status" id="bkmsg"></p>${bcode?`<textarea id="t-bcode" rows="4" readonly aria-label="Your backup">${esc(bcode)}</textarea><button class="go" data-a="bcopy">Copy the backup</button>`:''}</section>
+<section class="box"><h2>Bring one back</h2><p class="soft">This replaces what's in the app now.</p><textarea id="t-bpaste" data-draft="bpaste" rows="4" aria-label="Paste a backup" placeholder="Paste the whole backup">${esc(draft.bpaste||'')}</textarea><input id="rs-pass" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Password for this backup" placeholder="Its password"><button data-a="brestore">Restore</button><p class="soft" role="status" id="rsmsg"></p></section>`;
+const revive=o=>{const f=fresh(),str=(x,n=600)=>typeof x==='string'?x.slice(0,n):'',obj=x=>x&&typeof x==='object'&&!Array.isArray(x)?x:{},arr=x=>Array.isArray(x)?x:[];
+for(const[k,l]of Object.entries(obj(o.notes)))if(k==='worked'||/^(her|him)\.[a-z]+$/.test(k))f.notes[k]=arr(l).filter(x=>x&&typeof x.t==='string').map(x=>({t:str(x.t),s:x.s?1:0,...(x.sh?{sh:1}:{}),...(x.id?{id:str(x.id,40)}:{}),...(x.g?{g:str(x.g,40)}:{}),...(Object.hasOwn(SAYS,x.r||'')?{r:x.r}:{})}));
+for(const w of['her','him']){if(str(o.names?.[w]))f.names[w]=str(o.names[w],24);(f.asks||={})[w]=arr(o.asks?.[w]).filter(x=>typeof x==='string')}
+f.saved=arr(o.saved).filter(k=>/^[a-z]+-\d+$/.test(k));f.match=arr(o.match).filter(x=>typeof x==='string');
+f.me=['her','him','both'].includes(o.me)?o.me:'';f.got=o.got?{at:+o.got.at||0,card:clean(o.got.card)}:null;f.guess=clean(o.guess,1);
+for(const g of f.guess)if(Object.hasOwn(SAYS,obj(o.ans)[g.id]||''))f.ans[g.id]=o.ans[g.id];
+for(const s of S)if(Array.isArray(obj(o.hot)[s.id]))f.hot[s.id]=o.hot[s.id].filter(x=>typeof x==='string').map(x=>x.slice(0,160));
+f.bk=+o.bk||0;f.pass=D.pass;if(D.photos)f.photos=D.photos;return f};
+/* read aloud: Claude's voice for the built-in tips, only the phone's own voice for anything the couple wrote */
+let voice=null,vstop=false,tok=0,talking='',playing=false,run=0,primed=false,tmsg='';
+const synth=()=>'speechSynthesis'in window&&window.speechSynthesis,canTalk=own=>!!(synth()||(voice&&!own));
+const labels=()=>{document.querySelectorAll('[data-a=say]').forEach(b=>b.textContent=talking===b.dataset.v?'Stop reading':'Read aloud');document.querySelectorAll('.tmsg').forEach(e=>e.textContent=tmsg)};
+const hush=()=>{tok++;run++;playing=false;talking='';try{voice?.stop()}catch{}try{synth()&&synth().cancel()}catch{}};
+const prime=()=>{if(primed||!synth())return;primed=true;try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;synth().speak(u)}catch{}};
+const local=(txt,my)=>new Promise(done=>{const y=synth();if(!y)return done(false);y.cancel();
+const vs=y.getVoices().filter(v=>/^en/i.test(v.lang)),rank=v=>(/premium|enhanced|natural/i.test(v.name)?0:4)+(/ava|zoe|samantha|serena|allison|joelle|aria|jenny/i.test(v.name)?0:2)+(v.localService?0:9),pick=vs.sort((a,b)=>rank(a)-rank(b))[0];
+const parts=txt.match(/[^.!?]+[.!?]*["')]*\s*/g)||[txt];let i=0,started=false;const wd=setTimeout(()=>{if(!started){y.cancel();done(false)}},4000);
+const next=()=>{if(my!==tok){clearTimeout(wd);return done(false)}if(i>=parts.length)return done(true);const u=local.u=new SpeechSynthesisUtterance(parts[i++].trim());if(pick)u.voice=pick;u.lang=pick?.lang||'en-US';u.rate=.92;u.pitch=.95;u.onstart=()=>{started=true;clearTimeout(wd)};u.onend=next;u.onerror=()=>{clearTimeout(wd);done(false)};y.speak(u)};next()});
+const say=async(txt,own)=>{const my=++tok;vstop=false;try{synth()&&synth().cancel()}catch{}
+if(voice&&!own){try{await voice.speak(txt,{voice:'buttery',rate:.95,language:'en'});return my===tok}catch(e){if(my!==tok||vstop)return false;if(e?.code==='not_granted')voice=null}}
+return own&&voice?(voice.stop(),local(txt,my)):local(txt,my)};
+const NOPE='This phone isn\'t letting the app speak. Check that it isn\'t on silent, then try again.';
+const spoken=v=>{const[k,id]=v.split(':');if(k==='sheet'){const s=S.find(x=>x.id===id);return['Quick reminders. '+s.sheet.join('. ')+'.',false]}
+if(k==='hot')return['Turn it up. '+hot(id).join('. ')+'.',!!D.hot[id]];
+const cs=CATS.filter(c=>c[2]===side).map(c=>c[0]),l=[...got(id).filter(x=>cs.includes(x.c)),...cs.flatMap(c=>N(id+'.'+c))].sort((a,b)=>b.s-a.s).map(x=>x.t);return[[...new Set(l)].map(x=>x.replace(/[.\s]+$/,'')+'.').join(' '),true]};
+const sayBtn=(v,own)=>canTalk(own)?`<button class="flip" data-a="say" data-v="${v}">${talking===v?'Stop reading':'Read aloud'}</button><p class="tmsg" role="status">${tmsg}</p>`:'';
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const play=async()=>{const me=++run;playing=true;tmsg='';while(me===run&&view==='deck'){const s=S.find(x=>x.id===dk.id);
+if(dk.i>=dk.l.length){await say('Try tonight. '+s.tonight);if(me===run){playing=false;show()}return}
+if(!dk.o){dk.o=true;dk.an='dflip';show()}else show();const[a,b]=s.cards[dk.l[dk.i][0]],ok=await say(a+'. '+b);if(me!==run)return;
+if(!ok){playing=false;tmsg=vstop?'':NOPE;show();tmsg='';return}
+await wait(1100);if(me!==run||view!=='deck')return;dk.i++;dk.o=false;dk.an='dnext';show(1)}};
+window.claude?.use?.('tts').then(v=>{if(!v)return;voice=v;$('nav').classList.add('snd');v.onState?.(s=>{if(s.reason==='viewer_stopped')vstop=true});if(!synth())show()},()=>{});
+/* playable scenarios */
+let pl=null;
+const playTiles=()=>PLAY.length?`<section><h2>Play one out</h2><p class="soft">Pass the phone and choose what happens next. Every path ends well.</p><div class="list">${PLAY.map(p=>`<button class="sec" data-a="pstart" data-v="${p.id}"><h3>${p.title}</h3><span>${p.sub}</span></button>`).join('')}</div></section>`:'';
+const TURN={her:'Her turn',him:'His turn'};
+const V={
+home:()=>`<section style="--h:345"><button class="deal" data-a="service"><span class="fan" aria-hidden="true"><i></i><i></i><i></i></span><span><b>Room service</b><small>Send up one idea for tonight, picked for you both.</small></span></button></section>
+<section><h2>More to play with</h2><div class="list tiles">${S.slice(4).map((s,i)=>`<button class="sec" style="--h:${HUE[s.id]}" data-a="go" data-v="${s.id}"><i class="num" aria-hidden="true">${i+5}</i>${ICON[s.id]}<h3>${s.name}</h3></button>`).join('')}</div></section>
+<section><h2>Your cheat sheets</h2><p class="soft">${solo()?'You write yours, your spouse writes theirs, then you swap.':'Found a tip you love? Add it to a card, right from the guide.'}</p>${D.me?'':setup()}<div class="pair">${mini('her')}${mini('him')}</div></section>
+<section class="box"><h2>What worked for us</h2><p class="soft">One page for the two of you. The night, the move, the thing you want to do again.</p>${notes('worked')}</section>
+<section><h2>House rule</h2><p>You know your limits and your stop word. Take what you like, leave the rest and make it your own.</p></section>
+<p class="soft">For married adults, 18 and over.</p>`,
+search:()=>`<section class="pt">${back('home')}<h1>Search</h1></section><section class="find"><input id="find" type="search" autocomplete="off" aria-label="Search every tip" placeholder="Search every tip" value="${esc(sq)}"><div id="found" class="list" aria-live="polite">${results()}</div></section>`,
+settings:()=>`<section class="pt">${back('home')}<h1>Settings</h1></section>${setup()}<section class="box"><h2>Backup</h2><p class="soft">${D.bk?`Last backup: ${new Date(D.bk).toLocaleDateString()}. Make a new one when your cards change.`:'You haven\'t backed up yet. If this phone or browser gets cleared, your cards go with it.'}</p><button data-a="go" data-v="backup">Back up or restore</button></section>
+<section class="box"><h2>Passcode</h2><p class="soft">Keeps out casual looks. It isn't encryption, so lock your phone too. Everything you write stays in this browser unless you send it in a code, and clearing browser data erases it.</p>
+${D.pass?'<button data-a="unpass">Turn passcode off</button>':'<input id="newpass" type="password" inputmode="numeric" autocomplete="off" aria-label="New passcode" placeholder="At least 4 digits"><button data-a="pass">Set passcode</button>'}</section>`,
+myher:person('her'),myhim:person('him'),backup:()=>backupView(),
+play:()=>{if(!pl)return V.home();const p=PLAY.find(x=>x.id===pl.id),n=pl.at&&p.steps[pl.at],an=pl.an?'dnext':'';pl.an=0;return `<div class="guide deckv" style="--h:${HUE.scen}"><div class="dtop"><button data-a="pback">${pl.path.length?'Back a step':'Leave'}</button>${n&&!n.end?'<button data-a="pstop">Stop here</button>':''}</div>
+${!n?(pl.stop?`<div class="dcard on ${an}"><b>Back to just us</b><p>Game over, no reasons needed. Use your real names and hold each other a minute.</p></div><button class="go" data-a="go" data-v="scen">Done</button>`:`<div class="dcard on ${an}"><small>${p.sub}</small><b>${p.title}</b><p>${p.setup}</p></div><button class="go" data-a="pgo" data-v="${p.start}">We've got a stop word. Begin</button>`)
+:n.end?`<div class="dcard on ${an}"><small>${p.title}</small><b>${n.end}</b><p>${n.text}</p></div><button class="go" data-a="dopen" data-k="${n.deck[0]}" data-v="${CH[n.deck[0]].findIndex(c=>c[0]===n.deck[1])}">Take it from here: ${n.deck[1]}</button><button data-a="pstart" data-v="${p.id}">Play it again</button>`
+:`<div class="dcard ${an}"><small>${TURN[n.who]}</small><p class="scene">${n.text}</p></div><div class="list">${n.choices.map(([l,to])=>`<button class="choice" data-a="pgo" data-v="${to}">${l}</button>`).join('')}</div>`}</div>`},
+send:()=>solo()?sendView():setup(),open:()=>solo()?openView():setup(),
+tonight:()=>`<section><h1>Tonight</h1><div class="row pickone">${[['tip','One tip'],['plan','Full plan']].map(([k,t])=>`<button data-a="mode" data-v="${k}" aria-pressed="${mode===k}">${t}</button>`).join('')}</div>
+${mode==='tip'?(draw?card(draw,1):`<p class="soft">A single idea, drawn from ${kept_().length?'the cards you saved':'every guide'}.</p>`):(roll?`<p class="plan" role="status">${roll[0]}: ${roll[1]}, ${roll[2]}, ${roll[3]}.</p>`:'<p class="soft">Who leads, what you do, where, and one twist.</p>')}
+<button class="go" data-a="surprise">${(mode==='tip'?draw:roll)?'Again':'Surprise us'}</button></section>
+${playTiles()}
+<section><h2>Saved to try</h2>${kept_().length?`<ul class="notes">${kept_().map(k=>`<li><span>${get(k)[0]}</span><button data-a="save" data-v="${k}">Remove</button></li>`).join('')}</ul>`:'<p class="soft">Tap "Save to try" on any tip and it lands here.</p>'}</section>`,
+match:()=>{
+if(!M)return `<section><h1>What are we both open to?</h1><p>You each answer privately, then pass the phone. The app shows only what you both said yes or maybe to, and forgets the rest.</p><button class="go" data-a="mstart">${both().length?'Do it again':'Start'}</button></section>${both().length?`<section class="box"><h2>You're both open to</h2><ul class="notes">${both().map(m=>`<li><span>${esc(m)}</span></li>`).join('')}</ul></section>`:msg?`<p>${msg}</p>`:''}`;
+if(M.pass)return `<section><h1>Pass the phone</h1><p>First answers are hidden. Hand it over, no peeking.</p><button class="go" data-a="msecond">I'm the second one, start</button></section>`;
+const a=M.ans[M.who];return `<section><h1>${M.who?'Second':'First'} turn</h1><p class="soft">Go with your gut. Anything you leave blank counts as no.</p>${WISH.map((w,i)=>`<div class="pick"><b>${w}</b><div class="row">${['Yes','Maybe','No'].map(x=>`<button data-a="ans" data-k="${i}" data-v="${x}" aria-pressed="${a[i]===x}">${x}</button>`).join('')}</div></div>`).join('')}<button class="go" data-a="mdone">Done</button><button data-a="mquit">Cancel</button></section>`}};
+S.forEach((s,n)=>V[s.id]=()=>{const nx=S[(n+1)%S.length];return `<div class="guide" style="--h:${HUE[s.id]}"><header class="top"><button data-a="go" data-v="home">All guides</button>${ICON[s.id]}<h1>${s.name}</h1><p>${s.intro}</p></header>
+<div class="stack2" id="stack" tabindex="0" aria-label="Swipe between Quick reminders and Turn it up"><i class="snap2" aria-hidden="true"></i><section class="menu">${ICON[s.id]}<h2>Quick reminders</h2><ul>${s.sheet.map(x=>`<li>${x}</li>`).join('')}</ul>${sayBtn('sheet:'+s.id)}<button class="flip" data-a="turn" data-v="1">Swipe to turn it up</button></section>
+${hotCard(s)}</div>
+${s.id==='scen'?playTiles():''}<div class="chips jump">${CH[s.id].map(([c],x)=>`<button data-a="jump" data-v="${x}">${c}</button>`).join('')}</div>
+<button class="deal" data-a="dopen" data-k="${s.id}" data-v="all"><span class="fan" aria-hidden="true"><i></i><i></i><i>${ICON[s.id]}</i></span><span><b>Deal the whole deck</b><small>All ${s.cards.length} cards, start to finish. Tap to flip, tap for the next. ${mins(s.cards)}.</small></span></button>
+${CH[s.id].map(([c,l,nt,ln],x)=>`<section id="ch-${x}" class="chap"><div class="chh"><h2>${c}</h2>${nt?`<p class="soft">${nt}</p>`:''}</div><button class="deal sm" data-a="dopen" data-k="${s.id}" data-v="${x}" aria-label="Deal this chapter: ${c}"><span class="fan" aria-hidden="true"><i></i><i></i><i></i></span><span><b>Deal this chapter</b><small>${l.length} cards, start to finish. ${mins(l.map(i=>s.cards[i]))}.</small></span></button><div class="tips">${l.map(i=>card(s.id+'-'+i,tip===s.id+'-'+i)).join('')}</div>${ln?`<button data-a="go" data-v="${ln}">See the ${S.find(g=>g.id===ln).name} guide</button>`:''}</section>`).join('')}
+<section class="ticket"><h2>Try tonight</h2><p>${s.tonight}</p></section>
+<button class="sec nextg" style="--h:${HUE[nx.id]}" data-a="go" data-v="${nx.id}">${ICON[nx.id]}<span>Up next</span><h3>${nx.name}</h3></button></div>`});
+const hot=id=>D.hot[id]||HOT[id];
+const hotCard=s=>{const e=hotEd===s.id;return `<section class="menu dark" id="hot"><h2>Turn it up</h2>${e?`<div class="hedit">${hot(s.id).map((x,i)=>`<div><textarea id="hot-${i}" data-hot="${i}" rows="2" maxlength="160" aria-label="Reminder ${i+1}">${esc(x)}</textarea><button data-a="hdel" data-v="${i}" aria-label="Remove reminder ${i+1}">Remove</button></div>`).join('')}</div><div class="row"><button data-a="hadd">Add a line</button><button class="go" data-a="hdone">Done</button></div>${D.hot[s.id]?`<button class="flip" data-a="hreset">${hotAsk?'Yes, replace my lines':'Bring back the originals'}</button>`:''}`:`${hot(s.id).length?`<ul>${hot(s.id).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'<p>Yours to write.</p>'}${hot(s.id).length?sayBtn('hot:'+s.id,!!D.hot[s.id]):''}<button class="flip" data-a="hedit" data-v="${s.id}">Make it ours</button><button class="plain" data-a="turn" data-v="0">Back to quick reminders</button>`}</section>`};
+let dk=null;
+V.deck=()=>{if(!dk)return V.home();const s=S.find(x=>x.id===dk.id),n=dk.l.length,end=dk.i>=n,[i,c]=dk.l[dk.i]||[],k=s.id+'-'+i,x=end?null:s.cards[i],an=dk.an||'';dk.an='';
+return `<div class="guide deckv" style="--h:${HUE[s.id]}"><div class="dtop"><button data-a="go" data-v="${s.id}">All tips</button><span>${end?n:dk.i+1} of ${n}</span>${canTalk()?`<button data-a="dplay" aria-pressed="${playing}">${playing?'Stop':'Listen'}</button>`:''}<button data-a="dshuf">Shuffle</button></div>${tmsg?`<p class="soft" role="status">${tmsg}</p>`:''}
+<div class="bar" role="img" aria-label="${end?n:dk.i+1} of ${n}"><i style="width:${(end?n:dk.i+1)/n*100}%"></i></div>
+${end?`<div class="dcard on ${an}"><small>That's the deck</small><b>Try tonight</b><p>${s.tonight}</p><button data-a="dgo" data-v="0">Go again</button></div>`
+:`<button class="dcard ${dk.o?'on':''} ${an}" id="dcard" data-a="dtap" aria-expanded="${dk.o}">${dk.o?'':ICON[s.id]}<small>${c}</small><b>${x[0]}</b>${dk.o?`<p>${x[1]}</p>`:''}<em>${dk.o?'Tap for the next one':'Tap to flip'}</em></button>`}
+${!end&&dk.o?`<div class="dacts">${acts(k)}</div>`:''}<div class="dnav"><button data-a="dgo" data-v="${dk.i-1}" ${dk.i?'':'disabled'}>Previous</button><button data-a="dgo" data-v="${dk.i+1}" ${end?'disabled':''}>Next</button></div></div>`};
+const NAV=[['home','Home'],['myher','Her'],['myhim','Him'],['tonight','Tonight'],['match','Match']];
+const show=top=>{if(!V[view])view='home';$('hero').hidden=view!=='home';const y=scrollY,sx=$('stack')?.scrollLeft;A.innerHTML=V[view]();if(!top&&sx&&$('stack'))$('stack').scrollLeft=sx;
+$('nav').innerHTML=NAV.map(([k,t])=>[k,k==='my'+D.me?'My card':solo()&&k==='my'+other(D.me)?(k==='myher'?'Her card':'His card'):t]).map(([k,t])=>`<button data-a="go" data-v="${k}"${k===view||(k==='my'+D.me&&view==='send')||(solo()&&k==='my'+other(D.me)&&view==='open')||(k==='home'&&(view==='deck'||view==='search'||view==='settings'||view==='backup'||view==='play'||S.some(s=>s.id===view)))?' aria-current="page"':''}>${t}</button>`).join('');scrollTo(0,top?0:y)};
+const any=a=>a[Math.random()*a.length|0];
+const focus=k=>{const e=$('t-'+k);e.focus();e.setSelectionRange(e.value.length,e.value.length)};
+const F={
+go(v){hush();tmsg='';sq=bcode='';draft.bpaste='';if(hotEd)F.hdone();view=v;M=null;ed=last=sel=null;tip=qk=mom='';side=qi=0;code=busy='';draft.q=draft.own=draft.paste='';show(1);return 1},
+jump(v){$('ch-'+v).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});return 1},
+say(v){if(talking===v){hush();labels();return 1}hush();prime();talking=v;tmsg='';labels();const[x,own]=spoken(v),my=tok+1;say(x,own).then(ok=>{if(tok!==my)return;talking='';tmsg=ok||vstop?'':NOPE;labels();tmsg=''});return 1},
+dplay(){if(playing){hush();return}hush();prime();play();return 1},
+hitopen(v,b){const id=b.dataset.k;F.go(id);tip=id+'-'+v;show();document.querySelector(`[data-a=tip][data-v="${tip}"]`).closest('.tip').scrollIntoView({block:'center'});return 1},
+pstart(v){hush();pl={id:v,at:'',path:[],an:1};view='play';show(1);return 1},
+pgo(v){pl.path.push(pl.at);pl.at=v;pl.an=1;show(1);return 1},
+pback(){if(pl.path.length){pl.at=pl.path.pop();pl.stop=0;pl.an=1;show(1);return 1}return F.go('scen')},
+pstop(){pl.path=[];pl.at='';pl.stop=1;pl.an=1;show(1);return 1},
+bmake(v,b){const pw=$('bk-pass').value,m=x=>$('bkmsg')&&($('bkmsg').textContent=x);if(!globalThis.crypto?.subtle){m('This browser can\'t lock a backup. Open the app in Safari or Chrome.');return 1}if(pw.trim().length<8){m('Use at least 8 characters. A few random words works best.');return 1}
+b.disabled=true;m('Locking it...');const{photos,pass,...d}=D,at=Date.now();seal({v:1,kind:'backup',d:{...d,bk:at}},pw).then(c=>{if(view!=='backup')return;bcode='4 Lovers backup, '+new Date(at).toLocaleDateString()+'. Keep the whole message.\n\n'+c;show();$('t-bcode').scrollIntoView({block:'center'})},()=>{b.disabled=false;m('Something went wrong. Try again.')});return 1},
+bcopy(v,b){const ok=()=>{D.bk=Date.now();save()};navigator.clipboard.writeText(bcode).then(()=>{ok();b.textContent='Copied. Now paste it somewhere safe'},()=>{$('t-bcode').select();b.textContent='Press and hold the text to copy it'});return 1},
+brestore(v,b){const m=x=>$('rsmsg')&&($('rsmsg').textContent=x);if(!globalThis.crypto?.subtle){m('This browser can\'t open a backup. Open the app in Safari or Chrome.');return 1}
+if(!b.dataset.ok&&(count('her')||count('him')||N('worked').length)){b.dataset.ok=1;b.textContent='Yes, replace what\'s here';return 1}
+b.disabled=true;m('Opening...');unseal(draft.bpaste||'',$('rs-pass').value).then(o=>{b.disabled=false;if(o?.kind!=='backup'||!o.d)return m('That\'s a card from your spouse, not a backup. Open it from their card.');D=revive(o.d);save();F.go('home')},e=>{b.disabled=false;m(e.message==='part'?'Part of the backup is missing. Copy the whole message and paste it again.':e.message==='pw'?'That password doesn\'t open it.':'Something went wrong. Try again.')});return 1},
+service(){F.go('tonight');mode='tip';F.surprise();show(1);return 1},
+dopen(v,b){hush();const id=b.dataset.k,ch=CH[id].filter((_,x)=>v==='all'||x===+v);if(hotEd)F.hdone();dk={id,l:ch.flatMap(([c,l])=>l.map(i=>[i,c])),i:0,o:false,an:'dflip'};view='deck';show(1);return 1},
+dtap(){if(dk.o)return F.dgo(dk.i+1);dk.o=true;dk.an='dflip';show();$('dcard').focus({preventScroll:true});return 1},
+dgo(v){const i=Math.max(0,Math.min(dk.l.length,+v));dk.an=i<dk.i?'dprev':'dnext';dk.i=i;dk.o=false;show(1);$('dcard')?.focus({preventScroll:true});if(playing){tok++;play()}return 1},
+dshuf(){const l=dk.l;for(let i=l.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[l[i],l[j]]=[l[j],l[i]]}return F.dgo(0)},
+tip(v,b){if(view==='tonight')return 1;tip=tip===v?'':v;show();document.querySelector(`[data-a=tip][data-v="${v}"]`).scrollIntoView({block:'nearest'});return 1},
+save(v){D.saved=D.saved.includes(v)?D.saved.filter(x=>x!==v):[...D.saved,v];save()},
+pin(v,b){const k=b.dataset.k+'.bed',t=get(v)[0],i=N(k).findIndex(x=>x.t===t);if(i<0)N(k).push({t,s:0});else N(k).splice(i,1);save()},
+star(v,b){const x=N(b.dataset.k)[v];x.s=x.s?0:1;sel=null;save()},
+side(){hush();side=side?0:1;sel=ed=last=null;qi=0;qk=mom='';draft.q=draft.own='';show(1);A.querySelector('.pcard').classList.add('turn');return 1},
+note(v,b){const k=b.dataset.k;ed=null;sel=sel?.k===k&&sel.i===+v?null:{k,i:+v}},
+nedit(){ed={k:'',i:0};draft.edit=N(sel.k)[sel.i].t;show();focus('edit');return 1},
+nsave(){const v=(draft.edit||'').trim();if(v){const x=N(sel.k)[sel.i];if(x.t!==v){x.t=v;delete x.id;delete x.r}save()}ed=sel=null},nstop(){ed=sel=null},
+qsave(v,b){const a=(draft.q||'').trim();if(!a){focus('q');return 1}const w=b.dataset.k.split('.')[0];N(b.dataset.k).push({t:v+': '+a,s:0});D.asks[w]=D.asks[w].filter(x=>x!==v);draft.q=qk='';last=null;save()},
+qask(v,b){const l=D.asks[b.dataset.k];if(!l.includes(v))l.push(v);draft.q=qk='';save()},
+qskip(){if(qk)qk='';else qi++;draft.q=''},qpick(v){qk=v;draft.q='';show();focus('q');return 1},
+turn(v){const e=$('stack');e.scrollTo({left:+v?e.scrollWidth:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});return 1},
+hedit(v){hush();hotEd=v;hotAsk=0},
+hadd(){const l=[...hot(hotEd),''];D.hot[hotEd]=l;save();show();$('hot-'+(l.length-1)).focus();return 1},
+hdel(v){D.hot[hotEd]=hot(hotEd).filter((_,i)=>i!=v);save()},
+hdone(){if(D.hot[hotEd]){D.hot[hotEd]=D.hot[hotEd].map(x=>x.replace(/\s+/g,' ').trim()).filter(Boolean);save()}hotEd='';hotAsk=0},
+hreset(){if(hotAsk){delete D.hot[hotEd];hotAsk=0;save()}else hotAsk=1},
+me(v){hush();D.me=v;save();if(v!=='both'&&(view==='myher'||view==='myhim'))view='my'+v;show(1);return 1},
+reply(v,b){const id=b.dataset.k,g=D.guess.find(x=>x.id===id),k=D.me+'.'+g.c,same=D.ans[id]===v;D.notes[k]=N(k).filter(x=>x.g!==id);sel=ed=last=null;if(same)delete D.ans[id];else{D.ans[id]=v;if(v!=='no'&&!N(k).some(x=>x.t===g.t))N(k).push({t:g.t,s:v==='more'?1:0,g:id,sh:1})}save()},
+tickall(){for(const w of['her','him'])for(const{x}of lines(w))x.sh=1;save();document.querySelectorAll('[data-share]').forEach(e=>e.checked=true);code='';$('codebox')?.remove();return 1},
+seal(v,b){const pw=$('swap-pass').value,m=D.me,o=other(m),say=x=>$('swapmsg')&&($('swapmsg').textContent=x);
+const pick=(w,id)=>lines(w).filter(l=>l.x.sh).map(({c,x})=>({c,t:x.t,s:x.s?1:0,...(id?{id:x.id||=rid()}:{})}));
+if(!globalThis.crypto?.subtle){say('This browser can\'t make secure codes. Try Safari or Chrome.');return 1}
+if(pw.trim().length<8){say('Use at least 8 characters. A few random words works best.');return 1}
+const card=pick(m),notes=pick(o,1),ans={};for(const g of D.guess)if(D.ans[g.id])ans[g.id]=D.ans[g.id];
+if(!card.length&&!notes.length&&!Object.keys(ans).length){say('Tick at least one thing to share.');return 1}
+save();b.disabled=true;say('Locking it...');
+seal({v:1,from:m,name:D.names[m]||'',at:Date.now(),card,notes,ans},pw).then(c=>{if(view!=='send')return;code='A card for you. Open 4 Lovers and paste this whole message in:\n\n'+c;busy='';show();$('codebox').scrollIntoView({block:'center'})},()=>{b.disabled=false;say('Something went wrong. Try again.')});return 1},
+copycode(v,b){navigator.clipboard.writeText(code).then(()=>b.textContent='Copied. Now text it',()=>{$('t-code').select();b.textContent='Press and hold the code to copy it'});return 1},
+unseal(v,b){const pw=$('swap-pass').value,say=x=>$('swapmsg')&&($('swapmsg').textContent=x),o=other(D.me);
+if(!globalThis.crypto?.subtle){say('This browser can\'t open secure codes. Try Safari or Chrome.');return 1}
+b.disabled=true;say('Opening...');
+unseal(draft.paste||'',pw).then(d=>{if(view!=='open')return;b.disabled=false;
+if(d?.kind==='backup')return say('That\'s a backup, not a card. Restore it from Settings, under Backup.');
+if(d?.v!==1||(d.from!=='her'&&d.from!=='him'))return say('This code came from a different version of the app.');
+if(d.from===D.me)return say('This is your own code. Send it to your spouse, and paste theirs here.');
+if(D.got&&d.at<D.got.at)return say('You already have a newer card than this one.');
+D.got={at:+d.at||0,card:clean(d.card)};D.guess=clean(d.notes,1);const ids=new Set(D.guess.map(x=>x.id));for(const k in D.ans)if(!ids.has(k))delete D.ans[k];
+for(const{x}of lines(o)){const a=x.id&&d.ans?.[x.id];if(Object.hasOwn(SAYS,a||''))x.r=a;else delete x.r}
+if(typeof d.name==='string'&&d.name)D.names[o]=d.name.slice(0,24);save();F.go('my'+o)},e=>{b.disabled=false;say(e.message==='part'?'Part of the code is missing. Copy the whole message and paste it again.':e.message==='pw'?'That password doesn\'t open it. Check the spelling with your spouse.':'Something went wrong. Try again.')});return 1},
+mom(v){mom=mom===v?'':v},
+own(w){const n=(draft.own||'').split('\n').map(x=>x.trim()).filter(Boolean);if(!n.length){focus('own');return 1}N(w+(side?'.bed':'.day')).push(...n.map(t=>({t,s:0})));draft.own='';last=null;save()},
+easy(v,b){N(b.dataset.k).push({t:v,s:0});last=null;save()},
+unpic(w){delete D.photos[w];save()},
+mode(v){mode=v},
+surprise(){if(mode==='plan')roll=ROLL.map(any);else{const all=kept_().length?kept_():S.flatMap(s=>s.cards.map((_,i)=>s.id+'-'+i)),p=all.filter(k=>k!==draw);draw=any(p.length?p:all)}},
+add(k){const n=(draft[k]||'').split('\n').map(x=>x.trim()).filter(Boolean);if(!n.length){focus(k);return 1}
+if(ed?.k===k){const s=N(k)[ed.i].s;N(k).splice(ed.i,1,...n.map(t=>({t,s})));ed=null}else N(k).push(...n.map(t=>({t,s:0})));draft[k]='';last=null;save()},
+idea(v,b){const k=b.dataset.k;if(v.endsWith(':')){draft[k]=(draft[k]?draft[k].trimEnd()+'\n':'')+v+' ';show();focus(k);return 1}N(k).push({t:v,s:0});last=null;save()},
+del(v,b){const k=b.dataset.k;sel=null;last={k,i:+v,x:N(k).splice(v,1)[0]};if(ed?.k===k){ed=null;draft[k]=''}save()},
+undo(){N(last.k).splice(last.i,0,last.x);last=null;save()},
+edit(v,b){const k=b.dataset.k;ed={k,i:+v};draft[k]=N(k)[v].t;show();focus(k);return 1},
+uned(){draft[ed.k]='';ed=null},
+copy(w){const t=`How to love ${D.names[w]||PRO[w].o}\n`+CATS.filter(([c])=>N(w+'.'+c).length).map(([c,h])=>`\n${h}\n${N(w+'.'+c).map(x=>x.t).join('\n')}`).join('\n');const b=document.querySelector('[data-a=copy]');navigator.clipboard.writeText(t).then(()=>b.textContent='Copied',()=>b.textContent='Copying was blocked on this device');return 1},
+pass(){const p=$('newpass').value;if(!/^\d{4,}$/.test(p)){$('newpass').value='';$('newpass').placeholder='Use at least 4 digits';return 1}D.pass=p;save()},
+unpass(){D.pass='';save()},
+mstart(){M={who:0,ans:[{},{}]};show(1);return 1},
+ans(v,b){M.ans[M.who][b.dataset.k]=v;for(const x of b.parentNode.children)x.setAttribute('aria-pressed',x===b);return 1},
+mdone(){if(!M.who)M.pass=1;else{const ok=x=>x==='Yes'||x==='Maybe';D.match=WISH.filter((_,i)=>ok(M.ans[0][i])&&ok(M.ans[1][i]));M=null;save();if(!D.match.length)msg='No overlaps this time, and that\'s okay. Talk about one thing you\'re curious about instead.'}show(1);msg='';return 1},
+msecond(){M.pass=0;M.who=1;show(1);return 1},mquit(){M=null}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&&!F[b.dataset.a](b.dataset.v,b))show()});
+let tx=null;
+document.addEventListener('touchstart',e=>{tx=view==='deck'&&e.touches.length===1&&e.target.closest('.dcard')?[e.touches[0].clientX,e.touches[0].clientY]:null},{passive:true});
+document.addEventListener('touchend',e=>{if(!tx)return;const p=e.changedTouches[0],x=p.clientX-tx[0],y=p.clientY-tx[1];tx=null;if(Math.abs(x)>45&&Math.abs(x)>Math.abs(y)*1.4){e.preventDefault();if(x<0||dk.i)F.dgo(dk.i+(x<0?1:-1))}},{passive:false});
+document.addEventListener('keydown',e=>{if(view==='deck'&&/^Arrow(Left|Right)$/.test(e.key)){e.preventDefault();F.dgo(dk.i+(e.key==='ArrowRight'?1:-1))}});
+document.addEventListener('keydown',e=>{if(e.target.id==='stack'&&/^Arrow(Left|Right)$/.test(e.key)){e.preventDefault();F.turn(e.key==='ArrowRight'?1:0)}});
+document.addEventListener('input',e=>{const d=e.target.dataset;if(e.target.id==='find'){sq=e.target.value;$('found').innerHTML=results()}if(d.draft)draft[d.draft]=e.target.value;if(d.hot){const l=[...hot(hotEd)];l[d.hot]=e.target.value;D.hot[hotEd]=l;save()}if(d.name){D.names[d.name]=e.target.value.trim();save();$('who').textContent=D.names[d.name]||PRO[d.name].o}});
+document.addEventListener('change',e=>{const c=e.target;if(c.dataset.share){N(c.dataset.share)[c.dataset.i].sh=c.checked?1:0;save();code='';$('codebox')?.remove()}});
+document.addEventListener('change',e=>{const w=e.target.dataset.photo,f=e.target.files?.[0];if(!w||!f)return;const im=new Image(),u=URL.createObjectURL(f);
+const bad=()=>{msg='That photo couldn\'t be used. Try a different one.';show();msg=''};
+im.onerror=()=>{URL.revokeObjectURL(u);bad()};
+im.onload=()=>{const c=document.createElement('canvas'),s=Math.min(im.width,im.height),o=D.photos?.[w];c.width=c.height=480;c.getContext('2d').drawImage(im,(im.width-s)/2,(im.height-s)/2,s,s,0,0,480,480);URL.revokeObjectURL(u);
+D.photos={...D.photos,[w]:c.toDataURL('image/jpeg',.8)};save();if(!kept){if(o)D.photos[w]=o;else delete D.photos[w];save();bad()}else show()};im.src=u});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&(playing||talking)){hush();show()}});
+const lock=on=>{if(on)hush();$('lock').hidden=!on;for(const i of['hero','app','nav'])$(i).inert=on};
+$('lockf').addEventListener('submit',e=>{e.preventDefault();if($('passcode').value===D.pass)lock(false);else $('lockmsg').textContent='Not quite. Try again.';$('passcode').value=''});
+$('forgot').addEventListener('click',()=>{if(!ask){ask=1;$('forgot').textContent='Yes, erase all our notes';$('lockmsg').textContent='This deletes your cards, photos, saved tips and matches for good.';return}
+D=fresh();save();lock(false);show(1)});
+$('hand').innerHTML=S.slice(0,4).map((s,i)=>`<button style="--h:${HUE[s.id]}" data-a="go" data-v="${s.id}" aria-label="${s.name}"><i aria-hidden="true">${i+1}</i>${ICON[s.id]}<b>${s.short||s.name}</b></button>`).join('');
+const start=d=>{if(d?.view){view=d.view;draft=d.draft||{};side=d.side||0}show(1);if(D.pass)lock(true)};
+const h=window.claude?.hot;h?.snapshot?.(()=>({view,draft,side}));
+h?.ready?h.ready(start):start(h?.data);
+}
+</script></body></html>
